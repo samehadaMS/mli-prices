@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797151335.7814016,
+  "updated_at": 1797153138.9248087,
   "cooldown_until": 0,
   "prices": {
     "JPY::Excellent Bloodmoon Bow +10": {
@@ -8,7 +8,7 @@
       "lowest_price": "¥ 21,612",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1797151252.0409498,
+      "fetched_at": 1797153052.1157198,
       "status": "ok"
     },
     "JPY::Black Drankanto": {
@@ -17,7 +17,7 @@
       "lowest_price": "¥ 9,607",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1797151257.7071218,
+      "fetched_at": 1797153058.7239823,
       "status": "ok"
     },
     "JPY::Excellent Glacial Cobra Greaves +0": {
@@ -44,7 +44,7 @@
       "lowest_price": "¥ 7,157",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1797151262.9685419,
+      "fetched_at": 1797153065.765677,
       "status": "ok"
     },
     "JPY::Excellent Abyssal Tide Earring +0": {
@@ -62,7 +62,7 @@
       "lowest_price": "¥ 3,603",
       "median_price": "¥ 3,363.47",
       "volume": "9",
-      "fetched_at": 1797151269.0043578,
+      "fetched_at": 1797153072.3096719,
       "status": "ok"
     },
     "JPY::Infernal Thorn Earring +10": {
@@ -107,7 +107,7 @@
       "lowest_price": "¥ 3,456",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1797151275.2397697,
+      "fetched_at": 1797153077.597835,
       "status": "ok"
     },
     "JPY::Excellent Astral Mirror Ring +0": {
@@ -752,10 +752,10 @@
     "JPY::Purified Ascension Stone": {
       "market_hash_name": "Purified Ascension Stone",
       "currency_code": "JPY",
-      "lowest_price": "¥ 257",
+      "lowest_price": "¥ 246",
       "median_price": "¥ 240.01",
       "volume": "225",
-      "fetched_at": 1797151239.2587926,
+      "fetched_at": 1797153039.7285297,
       "status": "ok"
     },
     "JPY::Glacial Cobra Sabatons +0": {
@@ -1274,10 +1274,10 @@
     "JPY::Darkanita Sabatons": {
       "market_hash_name": "Darkanita Sabatons",
       "currency_code": "JPY",
-      "lowest_price": "¥145",
+      "lowest_price": "¥ 121",
       "median_price": "",
-      "volume": "8",
-      "fetched_at": 1797059222.139,
+      "volume": "",
+      "fetched_at": 1797153138.9226854,
       "status": "ok"
     },
     "JPY::Excellent Eclipse Sovereign Chestplate": {
@@ -1472,10 +1472,10 @@
     "JPY::WINDRUNNER · Medium Grade": {
       "market_hash_name": "WINDRUNNER · Medium Grade",
       "currency_code": "JPY",
-      "lowest_price": "¥121",
-      "median_price": "",
-      "volume": "5",
-      "fetched_at": 1797059222.139,
+      "lowest_price": "¥ 104",
+      "median_price": "¥ 96.07",
+      "volume": "3",
+      "fetched_at": 1797153133.5876584,
       "status": "ok"
     },
     "JPY::Excellent Jade Guardian Boots": {
@@ -1733,10 +1733,10 @@
     "JPY::FIRETRAKER · Medium Grade": {
       "market_hash_name": "FIRETRAKER · Medium Grade",
       "currency_code": "JPY",
-      "lowest_price": "¥99",
+      "lowest_price": "¥ 99",
       "median_price": "",
-      "volume": "1",
-      "fetched_at": 1797059222.139,
+      "volume": "",
+      "fetched_at": 1797153122.1006095,
       "status": "ok"
     },
     "JPY::Crimson Gryphon Helm": {
@@ -1769,10 +1769,10 @@
     "JPY::Abyssal Sovereign Boots": {
       "market_hash_name": "Abyssal Sovereign Boots",
       "currency_code": "JPY",
-      "lowest_price": "¥99",
-      "median_price": "",
-      "volume": "24",
-      "fetched_at": 1797059222.139,
+      "lowest_price": "¥ 90",
+      "median_price": "¥ 78.30",
+      "volume": "15",
+      "fetched_at": 1797153115.5272634,
       "status": "ok"
     },
     "JPY::Celestial Sovereign Bow": {
@@ -1796,10 +1796,10 @@
     "JPY::Legendary Forge Stone": {
       "market_hash_name": "Legendary Forge Stone",
       "currency_code": "JPY",
-      "lowest_price": "¥ 78",
+      "lowest_price": "¥ 75",
       "median_price": "¥ 78.01",
       "volume": "1,368",
-      "fetched_at": 1797151173.7100947,
+      "fetched_at": 1797152972.4899788,
       "status": "ok"
     },
     "JPY::Phoenixwing Bow +10": {
@@ -1841,10 +1841,10 @@
     "JPY::Bloodmoon Oath": {
       "market_hash_name": "Bloodmoon Oath",
       "currency_code": "JPY",
-      "lowest_price": "¥99",
-      "median_price": "",
-      "volume": "10",
-      "fetched_at": 1797059222.139,
+      "lowest_price": "¥ 96",
+      "median_price": "¥ 72.05",
+      "volume": "7",
+      "fetched_at": 1797153110.2283242,
       "status": "ok"
     },
     "JPY::Bloodmoon Bow": {
@@ -1922,10 +1922,10 @@
     "JPY::Black Sun Helm": {
       "market_hash_name": "Black Sun Helm",
       "currency_code": "JPY",
-      "lowest_price": "¥96",
-      "median_price": "",
-      "volume": "12",
-      "fetched_at": 1797059222.139,
+      "lowest_price": "¥ 69",
+      "median_price": "¥ 64.37",
+      "volume": "10",
+      "fetched_at": 1797153090.965471,
       "status": "ok"
     },
     "JPY::Crystal Dragon Grimoire": {
@@ -2066,10 +2066,10 @@
     "JPY::Wyrmfire Regent Legguards": {
       "market_hash_name": "Wyrmfire Regent Legguards",
       "currency_code": "JPY",
-      "lowest_price": "¥93",
-      "median_price": "",
-      "volume": "15",
-      "fetched_at": 1797059222.139,
+      "lowest_price": "¥ 96",
+      "median_price": "¥ 70.43",
+      "volume": "17",
+      "fetched_at": 1797153103.717975,
       "status": "ok"
     },
     "JPY::Astral Oracle Boots": {
@@ -2102,10 +2102,10 @@
     "JPY::Drankanto's Fang": {
       "market_hash_name": "Drankanto's Fang",
       "currency_code": "JPY",
-      "lowest_price": "¥88",
-      "median_price": "",
-      "volume": "19",
-      "fetched_at": 1797059222.139,
+      "lowest_price": "¥ 77",
+      "median_price": "¥ 74.70",
+      "volume": "17",
+      "fetched_at": 1797153097.2625341,
       "status": "ok"
     },
     "JPY::Eclipse Sovereign Legguards": {
@@ -2138,10 +2138,10 @@
     "JPY::Crystal Sovereign Axe": {
       "market_hash_name": "Crystal Sovereign Axe",
       "currency_code": "JPY",
-      "lowest_price": "¥85",
-      "median_price": "",
-      "volume": "10",
-      "fetched_at": 1797059222.139,
+      "lowest_price": "¥ 96",
+      "median_price": "¥ 85",
+      "volume": "3",
+      "fetched_at": 1797153083.848256,
       "status": "ok"
     },
     "JPY::Crimson Gryphon Chestplate": {
@@ -2312,7 +2312,7 @@
       "lowest_price": "¥ 70",
       "median_price": "¥ 72",
       "volume": "1,073",
-      "fetched_at": 1797151178.9756515,
+      "fetched_at": 1797152978.2573087,
       "status": "ok"
     },
     "JPY::SWORDANCER · Medium Grade": {
@@ -2354,19 +2354,19 @@
     "JPY::Ascension Stone": {
       "market_hash_name": "Ascension Stone",
       "currency_code": "JPY",
-      "lowest_price": "¥ 62",
+      "lowest_price": "¥ 61",
       "median_price": "¥ 61",
       "volume": "2,230",
-      "fetched_at": 1797151160.0545485,
+      "fetched_at": 1797152960.0910661,
       "status": "ok"
     },
     "JPY::Winter Star Wand": {
       "market_hash_name": "Winter Star Wand",
       "currency_code": "JPY",
-      "lowest_price": "¥54",
+      "lowest_price": "¥ 18",
       "median_price": "",
-      "volume": "9",
-      "fetched_at": 1797059222.139,
+      "volume": "",
+      "fetched_at": 1797153127.3429081,
       "status": "ok"
     },
     "JPY::Obsidian Molt (Excellent)": {
@@ -2804,10 +2804,10 @@
     "JPY::Grade Seal": {
       "market_hash_name": "Grade Seal",
       "currency_code": "JPY",
-      "lowest_price": "¥ 26",
+      "lowest_price": "¥ 24",
       "median_price": "¥ 21.62",
       "volume": "778",
-      "fetched_at": 1797151196.288793,
+      "fetched_at": 1797153000.515807,
       "status": "ok"
     },
     "JPY::Duelist's Crest · Lv. 1": {
@@ -2825,7 +2825,7 @@
       "lowest_price": "¥ 15",
       "median_price": "¥ 14.65",
       "volume": "243",
-      "fetched_at": 1797151233.443414,
+      "fetched_at": 1797153034.3384073,
       "status": "ok"
     },
     "JPY::Epic Reforge Stone ×5": {
@@ -2840,10 +2840,10 @@
     "JPY::Legendary Reforge Stone": {
       "market_hash_name": "Legendary Reforge Stone",
       "currency_code": "JPY",
-      "lowest_price": "¥ 24",
+      "lowest_price": "¥ 27",
       "median_price": "¥ 24.01",
       "volume": "1,742",
-      "fetched_at": 1797151166.980308,
+      "fetched_at": 1797152966.1430016,
       "status": "ok"
     },
     "JPY::Renewal Core": {
@@ -2885,10 +2885,10 @@
     "JPY::Gold Key": {
       "market_hash_name": "Gold Key",
       "currency_code": "JPY",
-      "lowest_price": "¥ 17",
+      "lowest_price": "¥ 16",
       "median_price": "¥ 16.58",
       "volume": "780",
-      "fetched_at": 1797151201.9587808,
+      "fetched_at": 1797152995.189042,
       "status": "ok"
     },
     "JPY::Cursed Jewel": {
@@ -3041,7 +3041,7 @@
       "lowest_price": "¥ 10",
       "median_price": "¥ 13.69",
       "volume": "987",
-      "fetched_at": 1797151184.4075177,
+      "fetched_at": 1797152983.5757468,
       "status": "ok"
     },
     "JPY::Sentinel Core": {
@@ -3146,10 +3146,10 @@
     "JPY::Excellent Stone": {
       "market_hash_name": "Excellent Stone",
       "currency_code": "JPY",
-      "lowest_price": "¥ 11",
+      "lowest_price": "¥ 10",
       "median_price": "¥ 10.57",
       "volume": "386",
-      "fetched_at": 1797151208.9837153,
+      "fetched_at": 1797153007.6558511,
       "status": "ok"
     },
     "JPY::Power Stone": {
@@ -3158,7 +3158,7 @@
       "lowest_price": "¥ 11",
       "median_price": "¥ 7.21",
       "volume": "942",
-      "fetched_at": 1797151190.4323344,
+      "fetched_at": 1797152989.8890498,
       "status": "ok"
     },
     "JPY::Rare Creature Egg": {
@@ -3401,7 +3401,7 @@
       "lowest_price": "¥ 9",
       "median_price": "¥ 9",
       "volume": "298",
-      "fetched_at": 1797151228.0223162,
+      "fetched_at": 1797153021.2741873,
       "status": "ok"
     },
     "JPY::Eternal Hourglass · Lv. 1": {
@@ -3419,7 +3419,7 @@
       "lowest_price": "¥ 15",
       "median_price": "¥ 11.01",
       "volume": "284",
-      "fetched_at": 1797151221.5977263,
+      "fetched_at": 1797153027.7032819,
       "status": "ok"
     },
     "JPY::Mystic Feather": {
@@ -3428,7 +3428,7 @@
       "lowest_price": "¥ 11",
       "median_price": "¥ 15.38",
       "volume": "315",
-      "fetched_at": 1797151214.7380965,
+      "fetched_at": 1797153014.580859,
       "status": "ok"
     },
     "JPY::Jade Fangs": {
@@ -3995,7 +3995,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 5.29",
       "volume": "136",
-      "fetched_at": 1797151245.8506007,
+      "fetched_at": 1797153045.7408578,
       "status": "ok"
     },
     "JPY::Earring of Despair +0": {
