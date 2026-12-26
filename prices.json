@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798328267.8106563,
+  "updated_at": 1798329197.3909311,
   "cooldown_until": 1797203490.9953434,
   "prices": {
     "JPY::Excellent Bloodmoon Bow +10": {
@@ -4717,7 +4717,2855 @@
       "volume": "",
       "fetched_at": 1798328267.8106563,
       "status": "ok"
+    },
+    "JPY::Xerhta": {
+      "market_hash_name": "Xerhta",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329014.5072777,
+      "status": "no_listings"
+    },
+    "JPY::Vanguard Dash · Medium Grade": {
+      "market_hash_name": "Vanguard Dash · Medium Grade",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 39",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329021.470523,
+      "status": "ok"
+    },
+    "JPY::Legendary Advanced Upgrade Stone": {
+      "market_hash_name": "Legendary Advanced Upgrade Stone",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 6",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329027.244732,
+      "status": "ok"
+    },
+    "JPY::Mythic · Storm Colossus Boots +0": {
+      "market_hash_name": "Mythic · Storm Colossus Boots +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329033.1860142,
+      "status": "no_listings"
+    },
+    "JPY::Stormhawk Quiver +0": {
+      "market_hash_name": "Stormhawk Quiver +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329040.2881403,
+      "status": "no_listings"
+    },
+    "JPY::Excellent Legendary · Stormhawk Quiver +0": {
+      "market_hash_name": "Excellent Legendary · Stormhawk Quiver +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329047.3677404,
+      "status": "no_listings"
+    },
+    "JPY::Scorpion Quiver +0": {
+      "market_hash_name": "Scorpion Quiver +0",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 99",
+      "median_price": "¥ 100.22",
+      "volume": "1",
+      "fetched_at": 1798329053.6380823,
+      "status": "ok"
+    },
+    "JPY::Excellent Legendary · Orb of Time +0": {
+      "market_hash_name": "Excellent Legendary · Orb of Time +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329059.159829,
+      "status": "no_listings"
+    },
+    "JPY::Eclipse Orb +0": {
+      "market_hash_name": "Eclipse Orb +0",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 113",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329064.4445162,
+      "status": "ok"
+    },
+    "JPY::Excellent Legendary · Scorpion Quiver +0": {
+      "market_hash_name": "Excellent Legendary · Scorpion Quiver +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329070.99375,
+      "status": "no_listings"
+    },
+    "JPY::Sage's Codex · Lv. 2": {
+      "market_hash_name": "Sage's Codex · Lv. 2",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329077.062898,
+      "status": "no_listings"
+    },
+    "JPY::Orb of Time +0": {
+      "market_hash_name": "Orb of Time +0",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 633",
+      "median_price": "¥ 294.36",
+      "volume": "1",
+      "fetched_at": 1798329084.111076,
+      "status": "ok"
+    },
+    "JPY::Excellent Legendary · Eclipse Orb +0": {
+      "market_hash_name": "Excellent Legendary · Eclipse Orb +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329089.7831514,
+      "status": "no_listings"
+    },
+    "JPY::Eclipse Anvil Chestplate +0": {
+      "market_hash_name": "Eclipse Anvil Chestplate +0",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 11,591",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329095.1078846,
+      "status": "ok"
+    },
+    "JPY::Mythic · Storm Colossus Greaves +0": {
+      "market_hash_name": "Mythic · Storm Colossus Greaves +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "¥ 8,451.53",
+      "volume": "1",
+      "fetched_at": 1798329101.255025,
+      "status": "no_listings"
+    },
+    "JPY::Aurora Prism Earring I +10": {
+      "market_hash_name": "Aurora Prism Earring I +10",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329107.6125112,
+      "status": "no_listings"
+    },
+    "JPY::Koi Tide Blade +0": {
+      "market_hash_name": "Koi Tide Blade +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329113.843643,
+      "status": "no_listings"
+    },
+    "JPY::Singularity Fists +0": {
+      "market_hash_name": "Singularity Fists +0",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 9,647",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329120.0782003,
+      "status": "ok"
+    },
+    "JPY::Astral Mirror Ring I +10": {
+      "market_hash_name": "Astral Mirror Ring I +10",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329126.4791663,
+      "status": "no_listings"
+    },
+    "JPY::Flame Surge · Medium Grade": {
+      "market_hash_name": "Flame Surge · Medium Grade",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 28",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329132.5931113,
+      "status": "ok"
+    },
+    "JPY::Paradox Eye Staff +0": {
+      "market_hash_name": "Paradox Eye Staff +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "¥ 8,499.58",
+      "volume": "2",
+      "fetched_at": 1798329138.9372928,
+      "status": "no_listings"
+    },
+    "JPY::Tide Oracle Chestplate +0": {
+      "market_hash_name": "Tide Oracle Chestplate +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329144.2936473,
+      "status": "no_listings"
+    },
+    "JPY::Broken Sky Ring I +10": {
+      "market_hash_name": "Broken Sky Ring I +10",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329150.1458063,
+      "status": "no_listings"
+    },
+    "JPY::Reaper's Crown +0": {
+      "market_hash_name": "Reaper's Crown +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329157.152651,
+      "status": "no_listings"
+    },
+    "JPY::Divine Protection": {
+      "market_hash_name": "Divine Protection",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 10",
+      "median_price": "¥ 7",
+      "volume": "1",
+      "fetched_at": 1798329163.4966247,
+      "status": "ok"
+    },
+    "JPY::Angelic Stone": {
+      "market_hash_name": "Angelic Stone",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 575",
+      "median_price": "¥ 482.47",
+      "volume": "5",
+      "fetched_at": 1798329169.932557,
+      "status": "ok"
+    },
+    "JPY::Excellent Legendary · Lion's Aegis +0": {
+      "market_hash_name": "Excellent Legendary · Lion's Aegis +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329177.1500368,
+      "status": "no_listings"
+    },
+    "JPY::Excellent Legendary · Reaper's Crown +0": {
+      "market_hash_name": "Excellent Legendary · Reaper's Crown +0",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 1,861",
+      "median_price": "¥ 1,859.01",
+      "volume": "1",
+      "fetched_at": 1798329184.0805151,
+      "status": "ok"
+    },
+    "JPY::Excellent Infernal Thorn Earring I +10": {
+      "market_hash_name": "Excellent Infernal Thorn Earring I +10",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329191.306102,
+      "status": "no_listings"
+    },
+    "JPY::Orb of the Eternal Pearl +0": {
+      "market_hash_name": "Orb of the Eternal Pearl +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798329197.191722,
+      "status": "no_listings"
     }
   },
-  "attempts": {}
+  "attempts": {},
+  "list_status": {
+    "attempted_at": 1798328835.3622718,
+    "total_count": 642,
+    "collected": 642,
+    "complete": true,
+    "added": 69,
+    "completed_at": 1798329006.7879958
+  },
+  "listings": {
+    "Gift 2026": {
+      "sell_listings": 126,
+      "seen_at": 1798329006.7879958
+    },
+    "Albaros": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Berserker Stone": {
+      "sell_listings": 194,
+      "seen_at": 1798329006.7879958
+    },
+    "Bigimpact": {
+      "sell_listings": 246,
+      "seen_at": 1798329006.7879958
+    },
+    "Dark Mage Stone": {
+      "sell_listings": 129,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Aurora Earring": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Celestial Orb": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Celestial Grimoire": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Solar Phoenix Staff": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Stormheart Earring": {
+      "sell_listings": 32,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Astral Wand": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Eclipse Dragon Staff": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Firetraker": {
+      "sell_listings": 35,
+      "seen_at": 1798329006.7879958
+    },
+    "Helper UFO": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Hunter Stone": {
+      "sell_listings": 44,
+      "seen_at": 1798329006.7879958
+    },
+    "Illusionist Stone": {
+      "sell_listings": 144,
+      "seen_at": 1798329006.7879958
+    },
+    "Silver Lucky Voxel Coin": {
+      "sell_listings": 23,
+      "seen_at": 1798329006.7879958
+    },
+    "Copper Lucky Voxel Coin": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Manalite": {
+      "sell_listings": 23,
+      "seen_at": 1798329006.7879958
+    },
+    "Mythic Lock Stone": {
+      "sell_listings": 76,
+      "seen_at": 1798329006.7879958
+    },
+    "Paladin Stone": {
+      "sell_listings": 162,
+      "seen_at": 1798329006.7879958
+    },
+    "Protection Stone": {
+      "sell_listings": 1046,
+      "seen_at": 1798329006.7879958
+    },
+    "Sniper Stone": {
+      "sell_listings": 137,
+      "seen_at": 1798329006.7879958
+    },
+    "Swordancer": {
+      "sell_listings": 118,
+      "seen_at": 1798329006.7879958
+    },
+    "Tarantulest": {
+      "sell_listings": 26,
+      "seen_at": 1798329006.7879958
+    },
+    "Uran": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Zairak": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Arcane Familiar": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Arcane Familiar · Superior Grade": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Arcane Familiar · Medium Grade": {
+      "sell_listings": 27,
+      "seen_at": 1798329006.7879958
+    },
+    "Arcane Ray": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Arcane Ray · Superior Grade": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Arcane Ray · Medium Grade": {
+      "sell_listings": 37,
+      "seen_at": 1798329006.7879958
+    },
+    "Albaro Horn": {
+      "sell_listings": 187,
+      "seen_at": 1798329006.7879958
+    },
+    "Albaro Horn ×5": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Arrow Rain": {
+      "sell_listings": 28,
+      "seen_at": 1798329006.7879958
+    },
+    "ARROW RAIN · Superior Grade": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "ARROW RAIN · Medium Grade": {
+      "sell_listings": 25,
+      "seen_at": 1798329006.7879958
+    },
+    "Ankharys Solar Jackal": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Ankharys Chest": {
+      "sell_listings": 61,
+      "seen_at": 1798329006.7879958
+    },
+    "Crown of Ankharys": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Uncommon Creature Egg": {
+      "sell_listings": 262,
+      "seen_at": 1798329006.7879958
+    },
+    "Uncommon Matter Core": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Uncommon Matter Core ×10": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Uncommon Matter Core ×5": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Umbra Moth Staff": {
+      "sell_listings": 41,
+      "seen_at": 1798329006.7879958
+    },
+    "Umbra Moth Staff +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Windrunner": {
+      "sell_listings": 39,
+      "seen_at": 1798329006.7879958
+    },
+    "WINDRUNNER · Medium Grade": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Uran Horn": {
+      "sell_listings": 47,
+      "seen_at": 1798329006.7879958
+    },
+    "Uran Gold": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Uran Bone": {
+      "sell_listings": 103,
+      "seen_at": 1798329006.7879958
+    },
+    "Uran Obsidian": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Phoenix Ring": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Celestial Sovereign Bow": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Staff of the Storm Throne": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Star Devourer Eclipse Staff": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Time Ring": {
+      "sell_listings": 27,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Crystal Sovereign Axe": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Crystal Dragon Grimoire": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Crimson Dragon Bow": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Eclipse Ring": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Thunderlord Greatsword": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Stone": {
+      "sell_listings": 148,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Candy Shotgun": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Chromatic Christmas Orb": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Colossal Candy Cane": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Snow Guardian Boots": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Snow Guardian Chestplate": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Snow Guardian Legguards": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Creature Egg": {
+      "sell_listings": 54,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Forge Stone": {
+      "sell_listings": 144,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Forge Stone ×10": {
+      "sell_listings": 274,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Forge Stone ×5": {
+      "sell_listings": 90,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Advanced Reforge Stone": {
+      "sell_listings": 49,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Advanced Upgrade Stone": {
+      "sell_listings": 233,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Matter Core": {
+      "sell_listings": 42,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Matter Core ×10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Matter Core ×5": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Reforge Stone": {
+      "sell_listings": 691,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Reforge Stone ×10": {
+      "sell_listings": 140,
+      "seen_at": 1798329006.7879958
+    },
+    "Epic Reforge Stone ×5": {
+      "sell_listings": 120,
+      "seen_at": 1798329006.7879958
+    },
+    "Aether Barrier": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Aether Barrier · Superior Grade": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Aether Barrier · Medium Grade": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Aether Bloom": {
+      "sell_listings": 78,
+      "seen_at": 1798329006.7879958
+    },
+    "Aether Bloom · Superior Grade": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Aether Bloom · Medium Grade": {
+      "sell_listings": 31,
+      "seen_at": 1798329006.7879958
+    },
+    "Aurora Earring": {
+      "sell_listings": 51,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Aurora Prism Earring +0": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Aurora Prism Earring +0": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Candy Shotgun": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Christmas Lights Bow": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Christmas Lights Bow +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Critical Damage Gem · Tier 3": {
+      "sell_listings": 114,
+      "seen_at": 1798329006.7879958
+    },
+    "Critical Damage Gem · Tier 4": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Chromatic Christmas Orb": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Cooldown Gem · Tier 3": {
+      "sell_listings": 46,
+      "seen_at": 1798329006.7879958
+    },
+    "Cobra Eye": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Common Creature Egg": {
+      "sell_listings": 304,
+      "seen_at": 1798329006.7879958
+    },
+    "Common Matter Core": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Common Matter Core ×10": {
+      "sell_listings": 26,
+      "seen_at": 1798329006.7879958
+    },
+    "Common Matter Core ×5": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Cyclops Mace": {
+      "sell_listings": 22,
+      "seen_at": 1798329006.7879958
+    },
+    "Shiny Common Creature Egg": {
+      "sell_listings": 30,
+      "seen_at": 1798329006.7879958
+    },
+    "Shiny Rare Creature Egg": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Shield Gem · Tier 3": {
+      "sell_listings": 97,
+      "seen_at": 1798329006.7879958
+    },
+    "Shield Gem · Tier 4": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Gingerbread Sword": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Skill Gem · Tier 4": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Skill Gem · Tier 5": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Superhero": {
+      "sell_listings": 26,
+      "seen_at": 1798329006.7879958
+    },
+    "SUPERHERO · Medium Grade": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Gelatinous Heart": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Socket Stone": {
+      "sell_listings": 1123,
+      "seen_at": 1798329006.7879958
+    },
+    "Solar Orbit": {
+      "sell_listings": 28,
+      "seen_at": 1798329006.7879958
+    },
+    "Solar Orbit · Superior Grade": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Solar Orbit · Medium Grade": {
+      "sell_listings": 25,
+      "seen_at": 1798329006.7879958
+    },
+    "Diamond Chest": {
+      "sell_listings": 41,
+      "seen_at": 1798329006.7879958
+    },
+    "Diamond Key": {
+      "sell_listings": 60,
+      "seen_at": 1798329006.7879958
+    },
+    "Damage Gem · Tier 3": {
+      "sell_listings": 63,
+      "seen_at": 1798329006.7879958
+    },
+    "Damage Gem · Tier 4": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Darkanita Helm": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Darkanita Helm (Excellent)": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Darkanita Lithic Wings S1": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Darkanita Cuirass": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Darkanita Cuirass (Excellent)": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Darkanita Greaves": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Darkanita Greaves (Excellent)": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Darkanita Sabatons": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Chain Lightning": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Chain Lightning · Superior Grade": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Chain Lightning · Medium Grade": {
+      "sell_listings": 36,
+      "seen_at": 1798329006.7879958
+    },
+    "Troll Club": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Drankanto's Fang": {
+      "sell_listings": 54,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Drankanto's Fang": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Drop Gem · Tier 3": {
+      "sell_listings": 56,
+      "seen_at": 1798329006.7879958
+    },
+    "Halloween Pumpkin Chest": {
+      "sell_listings": 62,
+      "seen_at": 1798329006.7879958
+    },
+    "Vital Energy": {
+      "sell_listings": 44,
+      "seen_at": 1798329006.7879958
+    },
+    "Backpack Plus": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Backpack Expander": {
+      "sell_listings": 67,
+      "seen_at": 1798329006.7879958
+    },
+    "Firearbok": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Black Sun Helm": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Manalite Scale": {
+      "sell_listings": 87,
+      "seen_at": 1798329006.7879958
+    },
+    "Mythic Advanced Upgrade Stone": {
+      "sell_listings": 324,
+      "seen_at": 1798329006.7879958
+    },
+    "Meteor Storm": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Meteor Storm · Superior Grade": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Meteor Storm · Medium Grade": {
+      "sell_listings": 28,
+      "seen_at": 1798329006.7879958
+    },
+    "Grade Seal": {
+      "sell_listings": 117,
+      "seen_at": 1798329006.7879958
+    },
+    "Rare Creature Egg": {
+      "sell_listings": 212,
+      "seen_at": 1798329006.7879958
+    },
+    "Rare Matter Core": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary · Astral Archmage +0": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Advanced Reforge Stone": {
+      "sell_listings": 71,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Advanced Upgrade Stone": {
+      "sell_listings": 212,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Matter Core": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Vulkaroth's Chest": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "Heart of Vulkaroth": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Phoenix Heart · Lv. 1": {
+      "sell_listings": 19,
+      "seen_at": 1798329006.7879958
+    },
+    "Phoenix Ring": {
+      "sell_listings": 46,
+      "seen_at": 1798329006.7879958
+    },
+    "Phoenixwing Bow +0": {
+      "sell_listings": 47,
+      "seen_at": 1798329006.7879958
+    },
+    "Phoenixwing Bow +10": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Phoenixwing Bow I +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Worldtree Bow": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Worldtree Bow": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Tortoise Talisman · Lv. 1": {
+      "sell_listings": 118,
+      "seen_at": 1798329006.7879958
+    },
+    "Critical Guard Gem · Tier 4": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Critical Guard Gem · Tier 5": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary · Ankharys Eclipse Helm +0": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary · Ankharys Eclipse Sabatons +0": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary · Ankharys Eclipse Cuirass +0": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary · Ankharys Eclipse Greaves +0": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary · Wings of Cataclysm S1 +0": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Creature Egg": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Runic Stone": {
+      "sell_listings": 379,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Reforge Stone": {
+      "sell_listings": 258,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Reforge Stone ×10": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Reforge Stone ×5": {
+      "sell_listings": 59,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Forge Stone": {
+      "sell_listings": 442,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Forge Stone ×10": {
+      "sell_listings": 125,
+      "seen_at": 1798329006.7879958
+    },
+    "Legendary Forge Stone ×5": {
+      "sell_listings": 63,
+      "seen_at": 1798329006.7879958
+    },
+    "Vanguard Dash": {
+      "sell_listings": 50,
+      "seen_at": 1798329006.7879958
+    },
+    "Vanguard Dash · Superior Grade": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Vanguard Dash · Medium Grade": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Jewel of Rejuvenation": {
+      "sell_listings": 486,
+      "seen_at": 1798329006.7879958
+    },
+    "Renewal Core": {
+      "sell_listings": 22,
+      "seen_at": 1798329006.7879958
+    },
+    "Second Wind": {
+      "sell_listings": 187,
+      "seen_at": 1798329006.7879958
+    },
+    "SECOND WIND · Medium Grade": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Winter Heart": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Winter Star Wand": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Execution Leap": {
+      "sell_listings": 189,
+      "seen_at": 1798329006.7879958
+    },
+    "EXECUTION LEAP · Medium Grade": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Executioner's Mark · Lv. 1": {
+      "sell_listings": 23,
+      "seen_at": 1798329006.7879958
+    },
+    "SWORDANCER · Superior Grade": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "SWORDANCER · Medium Grade": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Gladiator Gem · Tier 4": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Gladiator Gem · Tier 5": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Power Stone": {
+      "sell_listings": 457,
+      "seen_at": 1798329006.7879958
+    },
+    "Relic of Power · Lv. 1": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent · Astral Archmage +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent · Ankharys Eclipse Helm +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent · Ankharys Eclipse Greaves +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Legendary · Reaper's Crown +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Twin Fang": {
+      "sell_listings": 29,
+      "seen_at": 1798329006.7879958
+    },
+    "Counterattack": {
+      "sell_listings": 251,
+      "seen_at": 1798329006.7879958
+    },
+    "COUNTERATTACK · Medium Grade": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Harvest Scythe": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Monarch Crown": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Vampiric Gem · Tier 4": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Blizzard Scepter": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Cursed Lantern Staff": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Cursed Jewel": {
+      "sell_listings": 88,
+      "seen_at": 1798329006.7879958
+    },
+    "Cursed Jewel ×5": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Recovery Seal": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Evasive Step": {
+      "sell_listings": 101,
+      "seen_at": 1798329006.7879958
+    },
+    "EVASIVE STEP · Superior Grade": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "EVASIVE STEP · Medium Grade": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Infernal Thorn Earring +0": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Infernal Thorn Earring +0": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Infernal Pumpkin Sword": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Infernal Stone": {
+      "sell_listings": 42,
+      "seen_at": 1798329006.7879958
+    },
+    "Duskwatch Vanguard Boots +0": {
+      "sell_listings": 63,
+      "seen_at": 1798329006.7879958
+    },
+    "Duskwatch Vanguard Helm +0": {
+      "sell_listings": 42,
+      "seen_at": 1798329006.7879958
+    },
+    "Duskwatch Vanguard Chestplate +0": {
+      "sell_listings": 52,
+      "seen_at": 1798329006.7879958
+    },
+    "Duskwatch Vanguard Chestplate +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Duskwatch Vanguard Legguards +0": {
+      "sell_listings": 36,
+      "seen_at": 1798329006.7879958
+    },
+    "Duskreaver +0": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Nightfang Talons +0": {
+      "sell_listings": 59,
+      "seen_at": 1798329006.7879958
+    },
+    "Cataclysm Rune · Tier 4": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "BIGIMPACT · Medium Grade": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Angelic Stone": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Celestial Sovereign Bow": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Celestial Albaro": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Celestial Orb": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Celestial Grimoire": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Ancient Oak · Lv. 1": {
+      "sell_listings": 61,
+      "seen_at": 1798329006.7879958
+    },
+    "Solar Seraph": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Solar Phoenix Staff": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Sun Seraph Bow": {
+      "sell_listings": 8,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Sun Seraph Bow": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Matriarch Silk": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Sentinel Gem · Tier 4": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Sentinel Gem · Tier 5": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Warden Shield": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Guardian's Aegis · Lv. 1": {
+      "sell_listings": 40,
+      "seen_at": 1798329006.7879958
+    },
+    "Gem Extraction Hammer": {
+      "sell_listings": 135,
+      "seen_at": 1798329006.7879958
+    },
+    "Stone Jaw": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Tempest Bow +0": {
+      "sell_listings": 54,
+      "seen_at": 1798329006.7879958
+    },
+    "Tempest Bow +10": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Stormheart Earring": {
+      "sell_listings": 42,
+      "seen_at": 1798329006.7879958
+    },
+    "Heart of the Storm · Lv. 1": {
+      "sell_listings": 19,
+      "seen_at": 1798329006.7879958
+    },
+    "Staff of the Storm Throne": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Storm Emblem": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Pilgrim's Compass · Lv. 1": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Titan Gem · Tier 4": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Titan's Hammer · Lv. 1": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Colossal Candy Cane": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Veil Guardian Boots +0": {
+      "sell_listings": 31,
+      "seen_at": 1798329006.7879958
+    },
+    "Veil Guardian Helm +0": {
+      "sell_listings": 42,
+      "seen_at": 1798329006.7879958
+    },
+    "Veil Guardian Helm +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Veil Guardian Cuirass +0": {
+      "sell_listings": 22,
+      "seen_at": 1798329006.7879958
+    },
+    "Veil Guardian Cuirass +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Veil Guardian Legguards +0": {
+      "sell_listings": 32,
+      "seen_at": 1798329006.7879958
+    },
+    "Fortune Chalice · Lv. 1": {
+      "sell_listings": 56,
+      "seen_at": 1798329006.7879958
+    },
+    "Haunted Harvest Cuirass": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Haunted Harvest Sabatons": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Wraithmist Boots +0": {
+      "sell_listings": 44,
+      "seen_at": 1798329006.7879958
+    },
+    "Wraithmist Helm +0": {
+      "sell_listings": 48,
+      "seen_at": 1798329006.7879958
+    },
+    "Wraithmist Helm +10": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Wraithmist Chestplate +0": {
+      "sell_listings": 43,
+      "seen_at": 1798329006.7879958
+    },
+    "Wraithmist Legguards +0": {
+      "sell_listings": 37,
+      "seen_at": 1798329006.7879958
+    },
+    "Rending Cut": {
+      "sell_listings": 296,
+      "seen_at": 1798329006.7879958
+    },
+    "RENDING CUT · Superior Grade": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "RENDING CUT · Medium Grade": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Crippling Arrow": {
+      "sell_listings": 60,
+      "seen_at": 1798329006.7879958
+    },
+    "CRIPPLING ARROW · Superior Grade": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "CRIPPLING ARROW · Medium Grade": {
+      "sell_listings": 23,
+      "seen_at": 1798329006.7879958
+    },
+    "Empowered Earring +0": {
+      "sell_listings": 121,
+      "seen_at": 1798329006.7879958
+    },
+    "Empowered Earring +10": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Brutal Thrust": {
+      "sell_listings": 189,
+      "seen_at": 1798329006.7879958
+    },
+    "BRUTAL THRUST · Superior Grade": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "BRUTAL THRUST · Medium Grade": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Comet Wand +0": {
+      "sell_listings": 58,
+      "seen_at": 1798329006.7879958
+    },
+    "Comet Wand +10": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Comet Wand I +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Backstep Volley": {
+      "sell_listings": 123,
+      "seen_at": 1798329006.7879958
+    },
+    "BACKSTEP VOLLEY · Superior Grade": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "BACKSTEP VOLLEY · Medium Grade": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Resurrection Potion": {
+      "sell_listings": 128,
+      "seen_at": 1798329006.7879958
+    },
+    "Resurrection Potion ×5": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Warrior's Oath · Lv. 1": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Predator Instinct": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "PREDATOR INSTINCT · Superior Grade": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "PREDATOR INSTINCT · Medium Grade": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Devourer Jaws": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "Cyclone Dash": {
+      "sell_listings": 77,
+      "seen_at": 1798329006.7879958
+    },
+    "Chieftain Mask": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Orb +0": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Rune · Tier 4": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Ascension Stone": {
+      "sell_listings": 756,
+      "seen_at": 1798329006.7879958
+    },
+    "Stellar Core": {
+      "sell_listings": 69,
+      "seen_at": 1798329006.7879958
+    },
+    "Starbound Grimoire +0": {
+      "sell_listings": 81,
+      "seen_at": 1798329006.7879958
+    },
+    "Starbound Grimoire +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Starbound Grimoire I +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Star Devourer Eclipse Staff": {
+      "sell_listings": 19,
+      "seen_at": 1798329006.7879958
+    },
+    "Astral Crown": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Astral Reaper": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Astral Reaper": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Astral Oracle Boots": {
+      "sell_listings": 23,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Astral Oracle Boots": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Astral Oracle Helm": {
+      "sell_listings": 29,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Astral Oracle Helm": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Astral Oracle Chestplate": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Astral Oracle Chestplate": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Astral Oracle Legguards": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Astral Oracle Legguards": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Astral Wand": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Astral Orbit Bow": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Astral Orbit Bow": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Astral Mirror Ring +0": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Astral Mirror Ring +0": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Nebula Orb +0": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Astralwind Bow +0": {
+      "sell_listings": 50,
+      "seen_at": 1798329006.7879958
+    },
+    "Astralwind Bow +10": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Astralwind Bow I +10": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Orb of Time +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Time Ring": {
+      "sell_listings": 46,
+      "seen_at": 1798329006.7879958
+    },
+    "Encryption Scroll": {
+      "sell_listings": 372,
+      "seen_at": 1798329006.7879958
+    },
+    "Tyrant Skull": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Thorn Fin": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Thornbound Sentinel +0": {
+      "sell_listings": 44,
+      "seen_at": 1798329006.7879958
+    },
+    "Briarfin Boots +0": {
+      "sell_listings": 37,
+      "seen_at": 1798329006.7879958
+    },
+    "Briarfin Boots +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Briarfin Helm +0": {
+      "sell_listings": 29,
+      "seen_at": 1798329006.7879958
+    },
+    "Briarfin Helm +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Briarfin Chestplate +0": {
+      "sell_listings": 39,
+      "seen_at": 1798329006.7879958
+    },
+    "Briarfin Legguards +0": {
+      "sell_listings": 32,
+      "seen_at": 1798329006.7879958
+    },
+    "Briarfin Legguards +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Forest Heart": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Black Sun Helm": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Astral Archmage": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Ember Thunder": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Eclipse Sovereign Boots": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Eclipse Sovereign Chestplate": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Eclipse Sovereign Legguards": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Dusk Bow": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Dimensional Step": {
+      "sell_listings": 193,
+      "seen_at": 1798329006.7879958
+    },
+    "Dimensional Step · Superior Grade": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Dimensional Step · Medium Grade": {
+      "sell_listings": 38,
+      "seen_at": 1798329006.7879958
+    },
+    "Relentless Barrage": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "RELENTLESS BARRAGE · Superior Grade": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "RELENTLESS BARRAGE · Medium Grade": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Earring of Justice +0": {
+      "sell_listings": 653,
+      "seen_at": 1798329006.7879958
+    },
+    "Earring of Justice +10": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Ember Fang": {
+      "sell_listings": 30,
+      "seen_at": 1798329006.7879958
+    },
+    "Ember Fang (Excellent)": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Ember Sting": {
+      "sell_listings": 46,
+      "seen_at": 1798329006.7879958
+    },
+    "Ember Rattle": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Ember Moth Wand +0": {
+      "sell_listings": 84,
+      "seen_at": 1798329006.7879958
+    },
+    "Ember Moth Wand +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Ember Moth Wand I +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Ember Thunder": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Venom Fang": {
+      "sell_listings": 63,
+      "seen_at": 1798329006.7879958
+    },
+    "Venom Sac": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Clan Banner": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Crystal Sovereign Axe": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Crystal Dragon Grimoire": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Prison": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Prison · Superior Grade": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Prison · Medium Grade": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Ice Crown": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Glacial Dawn Spear +0": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Dawn Spear +0": {
+      "sell_listings": 23,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Compass +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Wing": {
+      "sell_listings": 41,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Glacial Wing": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Glacial Cobra Greaves +0": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Cobra Greaves +0": {
+      "sell_listings": 22,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Glacial Cobra Helm +0": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Cobra Helm +0": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Glacial Cobra Cuirass +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Cobra Cuirass +0": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Cobra Sabatons +0": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Glacial Drankanto": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Eternal Hourglass · Lv. 1": {
+      "sell_listings": 71,
+      "seen_at": 1798329006.7879958
+    },
+    "Duelist's Crest · Lv. 1": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Purified Ascension Stone": {
+      "sell_listings": 225,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Rune · Tier 4": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Sovereign Boots": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Abyssal Sovereign Boots": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Sovereign Helm": {
+      "sell_listings": 23,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Abyssal Sovereign Helm": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Sovereign Chestplate": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Abyssal Sovereign Chestplate": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Sovereign Legguards": {
+      "sell_listings": 29,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Abyssal Sovereign Legguards": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Abyssal Tide Earring +0": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Tide Earring +0": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Tide Earring +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Manta Boots +0": {
+      "sell_listings": 61,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Manta Boots +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Manta Helm +0": {
+      "sell_listings": 102,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Manta Cuirass +0": {
+      "sell_listings": 51,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Manta Cuirass +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Manta Legguards +0": {
+      "sell_listings": 72,
+      "seen_at": 1798329006.7879958
+    },
+    "Abyssal Manta Legguards +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Crimson Albaro": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Crimson Gryphon Boots": {
+      "sell_listings": 25,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Crimson Gryphon Boots": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Crimson Gryphon Helm": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Crimson Gryphon Helm": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Crimson Gryphon Chestplate": {
+      "sell_listings": 22,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Crimson Gryphon Chestplate": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Crimson Gryphon Legguards": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Crimson Gryphon Legguards": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Crimson Manalite": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Tide Oracle Helm +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Tidecaller Staff +0": {
+      "sell_listings": 48,
+      "seen_at": 1798329006.7879958
+    },
+    "Tidecaller Staff +10": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Tidal Orb +0": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Pyre Heart": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Ashen Wings": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Ash Oath Ring +0": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Ash Oath Ring +0": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Fire Tarantulest": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Igneous Sovereign": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "FIRETRAKER · Medium Grade": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Flame Surge · Medium Grade": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Infinite Stair Codex +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Mastery Book": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Mastery Book · Superior Grade": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Mastery Book · Medium Grade": {
+      "sell_listings": 53,
+      "seen_at": 1798329006.7879958
+    },
+    "Singularity Fists +0": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Berserker Gem · Tier 4": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Sniper Focus": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "SNIPER FOCUS · Superior Grade": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "SNIPER FOCUS · Medium Grade": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Hunter's Mark": {
+      "sell_listings": 36,
+      "seen_at": 1798329006.7879958
+    },
+    "HUNTER'S MARK · Superior Grade": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "HUNTER'S MARK · Medium Grade": {
+      "sell_listings": 29,
+      "seen_at": 1798329006.7879958
+    },
+    "Hunter Gem · Tier 4": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Hunter Gem · Tier 5": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Hunter's Fang · Lv. 1": {
+      "sell_listings": 37,
+      "seen_at": 1798329006.7879958
+    },
+    "Venom Volley": {
+      "sell_listings": 57,
+      "seen_at": 1798329006.7879958
+    },
+    "VENOM VOLLEY · Superior Grade": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "VENOM VOLLEY · Medium Grade": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Beastmaster's Totem · Lv. 1": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "King's Fangs": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Amberroot Bastion Boots +0": {
+      "sell_listings": 74,
+      "seen_at": 1798329006.7879958
+    },
+    "Amberroot Bastion Boots +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Amberroot Bastion Helm +0": {
+      "sell_listings": 71,
+      "seen_at": 1798329006.7879958
+    },
+    "Amberroot Bastion Chestplate +0": {
+      "sell_listings": 76,
+      "seen_at": 1798329006.7879958
+    },
+    "Amberroot Bastion Chestplate +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Amberroot Bastion Legguards +0": {
+      "sell_listings": 53,
+      "seen_at": 1798329006.7879958
+    },
+    "Amberroot Bastion Legguards +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Amberquake Maul +0": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Life Gem · Tier 3": {
+      "sell_listings": 82,
+      "seen_at": 1798329006.7879958
+    },
+    "Life Gem · Tier 4": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Ravager Eye": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "Sentinel Core": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "White Firearbok": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Pearl Leviathan": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Wisdom Gem · Tier 4": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Bastion of Stone · Lv. 1": {
+      "sell_listings": 44,
+      "seen_at": 1798329006.7879958
+    },
+    "Bastion of Stone · Lv. 2": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Stonehide Idol": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Dune Diadem": {
+      "sell_listings": 19,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Broken Sky Ring +0": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Broken Sky Ring +0": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Bastion Fist": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Divine Protection": {
+      "sell_listings": 38,
+      "seen_at": 1798329006.7879958
+    },
+    "Mystic Feather": {
+      "sell_listings": 46,
+      "seen_at": 1798329006.7879958
+    },
+    "Mystic Feather ×10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Mystic Feather ×5": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Divine Protection Stone": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Divine Stone": {
+      "sell_listings": 174,
+      "seen_at": 1798329006.7879958
+    },
+    "Mythic · Asterelle +0": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Mythic · Heart of the Aurora +0": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Mythic · Kohaku +0": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Mythic · M4 · Helios +0": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Mythic Energy": {
+      "sell_listings": 46,
+      "seen_at": 1798329006.7879958
+    },
+    "Mythic Creature Egg": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Movement Speed Gem · Tier 3": {
+      "sell_listings": 43,
+      "seen_at": 1798329006.7879958
+    },
+    "Wyrmfire Executioner": {
+      "sell_listings": 19,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Wyrmfire Executioner": {
+      "sell_listings": 16,
+      "seen_at": 1798329006.7879958
+    },
+    "Wyrmfire Regent Boots": {
+      "sell_listings": 26,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Wyrmfire Regent Boots": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Wyrmfire Regent Helm": {
+      "sell_listings": 25,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Wyrmfire Regent Helm": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Wyrmfire Regent Chestplate": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Wyrmfire Regent Chestplate": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Wyrmfire Regent Legguards": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Wyrmfire Regent Legguards": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Wyrmfang Bow": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Wyrmfang Bow": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Wyrmfang Bow +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Wyrmfang Bow I +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Refined Mystic Feather": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Red Drankanto": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Crimson Dragon Bow": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Crimson Forge Axe +0": {
+      "sell_listings": 15,
+      "seen_at": 1798329006.7879958
+    },
+    "Crimson Forge Axe +0": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Amethyst Armadillo Boots +0": {
+      "sell_listings": 39,
+      "seen_at": 1798329006.7879958
+    },
+    "Amethyst Armadillo Boots +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Amethyst Armadillo Helm +0": {
+      "sell_listings": 56,
+      "seen_at": 1798329006.7879958
+    },
+    "Amethyst Armadillo Helm +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Amethyst Armadillo Cuirass +0": {
+      "sell_listings": 54,
+      "seen_at": 1798329006.7879958
+    },
+    "Amethyst Armadillo Legguards +0": {
+      "sell_listings": 67,
+      "seen_at": 1798329006.7879958
+    },
+    "Experience Gem · Tier 3": {
+      "sell_listings": 50,
+      "seen_at": 1798329006.7879958
+    },
+    "Experience Gem · Tier 4": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Experience Gem · Tier 5": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Earring of Despair +0": {
+      "sell_listings": 538,
+      "seen_at": 1798329006.7879958
+    },
+    "Scarlet Yew Bow": {
+      "sell_listings": 31,
+      "seen_at": 1798329006.7879958
+    },
+    "Scarlet Yew Bow +10": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Brood Heart": {
+      "sell_listings": 53,
+      "seen_at": 1798329006.7879958
+    },
+    "Emerald Manalite": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Emerald Serpent Bow +0": {
+      "sell_listings": 57,
+      "seen_at": 1798329006.7879958
+    },
+    "Emerald Serpent Bow +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Emerald Serpent Bow I +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Verdant Quiver +0": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Jade Guardian Boots": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Jade Guardian Boots": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Jade Guardian Helm": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Jade Guardian Helm": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Jade Guardian Chestplate": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Jade Guardian Chestplate": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Jade Guardian Legguards": {
+      "sell_listings": 23,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Jade Guardian Legguards": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Jade Fangs": {
+      "sell_listings": 22,
+      "seen_at": 1798329006.7879958
+    },
+    "Resilience Gem · Tier 4": {
+      "sell_listings": 5,
+      "seen_at": 1798329006.7879958
+    },
+    "Resilience Gem · Tier 5": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Blueflame Pumpkin Crown": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Void Reaper Trophy": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Null Swarm Crossbow +0": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Eye of the Void · Lv. 1": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Bow +0": {
+      "sell_listings": 48,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Bow +10": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Ring": {
+      "sell_listings": 28,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Staff +0": {
+      "sell_listings": 41,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Staff +10": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Staff I +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Sentinel Boots +0": {
+      "sell_listings": 27,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Sentinel Helm +0": {
+      "sell_listings": 43,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Sentinel Helm +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Sentinel Cuirass +0": {
+      "sell_listings": 38,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Sentinel Cuirass +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Sentinel Legguards +0": {
+      "sell_listings": 25,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Sovereign Boots": {
+      "sell_listings": 23,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Sovereign Chestplate": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Sovereign Legguards": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Anvil Chestplate +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Anvil Greaves +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Eclipse Dragon Staff": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Butterfly Wings S1": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Fusion Core": {
+      "sell_listings": 54,
+      "seen_at": 1798329006.7879958
+    },
+    "Scorpion Quiver +0": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Sanguine Watcher Bow": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Bloodmoon Idol · Lv. 1": {
+      "sell_listings": 28,
+      "seen_at": 1798329006.7879958
+    },
+    "Bloodmoon Bow": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Bloodmoon Bow": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Bloodmoon Oath": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Bloodmoon Oath": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Ripsaw Greatblade +0": {
+      "sell_listings": 42,
+      "seen_at": 1798329006.7879958
+    },
+    "Bastion Gem · Tier 4": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Overlord Claw": {
+      "sell_listings": 17,
+      "seen_at": 1798329006.7879958
+    },
+    "Watcher's Horn": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Parallax Bow +0": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Crystal of Harmony · Lv. 1": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Penetration Gem · Tier 3": {
+      "sell_listings": 45,
+      "seen_at": 1798329006.7879958
+    },
+    "Sage's Codex · Lv. 1": {
+      "sell_listings": 28,
+      "seen_at": 1798329006.7879958
+    },
+    "Ricochet Shots": {
+      "sell_listings": 31,
+      "seen_at": 1798329006.7879958
+    },
+    "RICOCHET SHOTS · Medium Grade": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Evolution Orb": {
+      "sell_listings": 70,
+      "seen_at": 1798329006.7879958
+    },
+    "Evolution Stone": {
+      "sell_listings": 118,
+      "seen_at": 1798329006.7879958
+    },
+    "Evolution Stone ×5": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Gold Chest": {
+      "sell_listings": 228,
+      "seen_at": 1798329006.7879958
+    },
+    "Gold Key": {
+      "sell_listings": 149,
+      "seen_at": 1798329006.7879958
+    },
+    "Iron Sentinel · Lv. 1": {
+      "sell_listings": 57,
+      "seen_at": 1798329006.7879958
+    },
+    "Iron Guard": {
+      "sell_listings": 198,
+      "seen_at": 1798329006.7879958
+    },
+    "IRON GUARD · Medium Grade": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Ironfang Axe": {
+      "sell_listings": 25,
+      "seen_at": 1798329006.7879958
+    },
+    "Silver Chest": {
+      "sell_listings": 130,
+      "seen_at": 1798329006.7879958
+    },
+    "Silver Key": {
+      "sell_listings": 1199,
+      "seen_at": 1798329006.7879958
+    },
+    "Armor Fragment": {
+      "sell_listings": 377,
+      "seen_at": 1798329006.7879958
+    },
+    "Armor Fragment ×10": {
+      "sell_listings": 32,
+      "seen_at": 1798329006.7879958
+    },
+    "Armor Fragment ×5": {
+      "sell_listings": 47,
+      "seen_at": 1798329006.7879958
+    },
+    "Defense Gem · Tier 3": {
+      "sell_listings": 40,
+      "seen_at": 1798329006.7879958
+    },
+    "Defense Gem · Tier 4": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Limiter Stone": {
+      "sell_listings": 179,
+      "seen_at": 1798329006.7879958
+    },
+    "Sunturn Ring +0": {
+      "sell_listings": 502,
+      "seen_at": 1798329006.7879958
+    },
+    "Sunturn Ring +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Sunfire Seal · Lv. 1": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Sunwing Seraph Boots": {
+      "sell_listings": 24,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Sunwing Seraph Boots": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Sunwing Seraph Helm": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Sunwing Seraph Helm": {
+      "sell_listings": 21,
+      "seen_at": 1798329006.7879958
+    },
+    "Sunwing Seraph Chestplate": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Sunwing Seraph Chestplate": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "Sunwing Seraph Legguards": {
+      "sell_listings": 19,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Sunwing Seraph Legguards": {
+      "sell_listings": 11,
+      "seen_at": 1798329006.7879958
+    },
+    "Snow Guardian Boots": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Snow Guardian Helm": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Snow Guardian Chestplate": {
+      "sell_listings": 3,
+      "seen_at": 1798329006.7879958
+    },
+    "Snow Guardian Legguards": {
+      "sell_listings": 6,
+      "seen_at": 1798329006.7879958
+    },
+    "Zero Frost Ring +0": {
+      "sell_listings": 528,
+      "seen_at": 1798329006.7879958
+    },
+    "Zero Frost Ring +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Thunder Sigil": {
+      "sell_listings": 30,
+      "seen_at": 1798329006.7879958
+    },
+    "Thunder Sigil · Superior Grade": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Thunder Sigil · Medium Grade": {
+      "sell_listings": 22,
+      "seen_at": 1798329006.7879958
+    },
+    "Thunderlord Greatsword": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Thunderclap Gauntlets": {
+      "sell_listings": 14,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Thunderclap Gauntlets": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Frost Orb": {
+      "sell_listings": 13,
+      "seen_at": 1798329006.7879958
+    },
+    "Frostbound Crown · Lv. 1": {
+      "sell_listings": 30,
+      "seen_at": 1798329006.7879958
+    },
+    "Scepter of Frost": {
+      "sell_listings": 39,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Scepter of Frost": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "Rimeguard Sentinel Boots +0": {
+      "sell_listings": 26,
+      "seen_at": 1798329006.7879958
+    },
+    "Rimeguard Sentinel Boots +10": {
+      "sell_listings": 2,
+      "seen_at": 1798329006.7879958
+    },
+    "Rimeguard Sentinel Helm +0": {
+      "sell_listings": 63,
+      "seen_at": 1798329006.7879958
+    },
+    "Rimeguard Sentinel Helm +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Rimeguard Sentinel Chestplate +0": {
+      "sell_listings": 33,
+      "seen_at": 1798329006.7879958
+    },
+    "Rimeguard Sentinel Legguards +0": {
+      "sell_listings": 48,
+      "seen_at": 1798329006.7879958
+    },
+    "Windwhisper Earring +0": {
+      "sell_listings": 422,
+      "seen_at": 1798329006.7879958
+    },
+    "Windwhisper Earring +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Jewel of Flight": {
+      "sell_listings": 55,
+      "seen_at": 1798329006.7879958
+    },
+    "Jewel of Flight ×10": {
+      "sell_listings": 9,
+      "seen_at": 1798329006.7879958
+    },
+    "Jewel of Flight ×5": {
+      "sell_listings": 4,
+      "seen_at": 1798329006.7879958
+    },
+    "Skull Ring +0": {
+      "sell_listings": 465,
+      "seen_at": 1798329006.7879958
+    },
+    "Skull Ring +10": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Cackling Pumpkin Orb": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Jewel of the Soul": {
+      "sell_listings": 65,
+      "seen_at": 1798329006.7879958
+    },
+    "Jewel of the Soul ×10": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Jewel of the Soul ×5": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Spirit Lantern · Lv. 1": {
+      "sell_listings": 105,
+      "seen_at": 1798329006.7879958
+    },
+    "Mantle of Dusk · Lv. 1": {
+      "sell_listings": 33,
+      "seen_at": 1798329006.7879958
+    },
+    "Mantle of Dusk · Lv. 6": {
+      "sell_listings": 1,
+      "seen_at": 1798329006.7879958
+    },
+    "Dusk Bow": {
+      "sell_listings": 18,
+      "seen_at": 1798329006.7879958
+    },
+    "Daybreak Sovereign": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Excellent Daybreak Sovereign": {
+      "sell_listings": 12,
+      "seen_at": 1798329006.7879958
+    },
+    "Obsidian Tarantulest": {
+      "sell_listings": 10,
+      "seen_at": 1798329006.7879958
+    },
+    "Obsidian Molt": {
+      "sell_listings": 20,
+      "seen_at": 1798329006.7879958
+    },
+    "Obsidian Molt (Excellent)": {
+      "sell_listings": 7,
+      "seen_at": 1798329006.7879958
+    },
+    "Obsidian Carapace": {
+      "sell_listings": 48,
+      "seen_at": 1798329006.7879958
+    }
+  }
 }
