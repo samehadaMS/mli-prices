@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798392845.3345873,
+  "updated_at": 1798394541.324174,
   "cooldown_until": 1797203490.9953434,
   "prices": {
     "JPY::Excellent Bloodmoon Bow +10": {
@@ -68,7 +68,7 @@
       "lowest_price": "¥ 1,280",
       "median_price": "¥ 1,448.83",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 901,
       "buy_orders": 14,
@@ -98,7 +98,7 @@
       "lowest_price": "¥ 3,719",
       "median_price": "¥ 3,668.93",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 2898,
       "buy_orders": 21,
@@ -128,7 +128,7 @@
       "lowest_price": "¥ 978",
       "median_price": "¥ 825.22",
       "volume": "24",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 627,
       "buy_orders": 15,
@@ -143,7 +143,7 @@
       "lowest_price": "¥ 472",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 186,
       "buy_orders": 5,
@@ -158,7 +158,7 @@
       "lowest_price": "¥ 1,933",
       "median_price": "¥ 1,583.87",
       "volume": "11",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 1468,
       "buy_orders": 16,
@@ -248,7 +248,7 @@
       "lowest_price": "¥ 1,195",
       "median_price": "¥ 950",
       "volume": "11",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 920,
       "buy_orders": 31,
@@ -278,7 +278,7 @@
       "lowest_price": "¥ 351",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 192,
       "buy_orders": 5,
@@ -338,7 +338,7 @@
       "lowest_price": "¥ 363",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 175,
       "buy_orders": 15,
@@ -353,7 +353,7 @@
       "lowest_price": "¥ 377",
       "median_price": "¥ 363.10",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 98,
       "buy_orders": 7,
@@ -488,7 +488,7 @@
       "lowest_price": "¥ 230",
       "median_price": "¥ 343.25",
       "volume": "294",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 206,
       "buy_orders": 40,
@@ -518,7 +518,7 @@
       "lowest_price": "¥ 151",
       "median_price": "¥ 179.39",
       "volume": "6",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 119,
       "buy_orders": 19,
@@ -563,7 +563,7 @@
       "lowest_price": "¥ 483",
       "median_price": "¥ 507.05",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 300,
       "buy_orders": 11,
@@ -590,10 +590,10 @@
     "JPY::Aether Barrier · Superior Grade": {
       "market_hash_name": "Aether Barrier · Superior Grade",
       "currency_code": "JPY",
-      "lowest_price": "¥ 215",
+      "lowest_price": "¥ 148",
       "median_price": "¥ 98.07",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 100,
       "buy_orders": 8,
@@ -623,7 +623,7 @@
       "lowest_price": "¥ 150",
       "median_price": "¥ 118.12",
       "volume": "11",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 100,
       "buy_orders": 7,
@@ -668,7 +668,7 @@
       "lowest_price": "¥ 483",
       "median_price": "¥ 136",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 42,
       "buy_orders": 3,
@@ -683,7 +683,7 @@
       "lowest_price": "¥ 650",
       "median_price": "¥ 547.12",
       "volume": "11",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 521,
       "buy_orders": 23,
@@ -710,10 +710,10 @@
     "JPY::Albaros": {
       "market_hash_name": "Albaros",
       "currency_code": "JPY",
-      "lowest_price": "¥ 98",
+      "lowest_price": "¥ 118",
       "median_price": "¥ 88.98",
       "volume": "25",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 25,
       "buy_orders": 4,
@@ -743,7 +743,7 @@
       "lowest_price": "¥ 156",
       "median_price": "¥ 120.74",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 134,
       "buy_orders": 79,
@@ -758,7 +758,7 @@
       "lowest_price": "¥ 303",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 160,
       "buy_orders": 8,
@@ -788,7 +788,7 @@
       "lowest_price": "¥ 48",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 14,
       "buy_orders": 13,
@@ -818,7 +818,7 @@
       "lowest_price": "¥ 420",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 364,
       "buy_orders": 6,
@@ -833,7 +833,7 @@
       "lowest_price": "¥ 105",
       "median_price": "¥ 105.28",
       "volume": "24",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 79,
       "buy_orders": 10,
@@ -848,7 +848,7 @@
       "lowest_price": "¥ 100",
       "median_price": "¥ 119",
       "volume": "30",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 99,
       "buy_orders": 27,
@@ -863,7 +863,7 @@
       "lowest_price": "¥ 114",
       "median_price": "¥ 153",
       "volume": "63",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 87,
       "buy_orders": 43,
@@ -938,7 +938,7 @@
       "lowest_price": "¥ 119",
       "median_price": "¥ 130.64",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 100,
       "buy_orders": 30,
@@ -953,7 +953,7 @@
       "lowest_price": "¥ 470",
       "median_price": "¥ 424",
       "volume": "5",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 315,
       "buy_orders": 15,
@@ -983,7 +983,7 @@
       "lowest_price": "¥ 170",
       "median_price": "¥ 168.79",
       "volume": "6",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 122,
       "buy_orders": 8,
@@ -1028,7 +1028,7 @@
       "lowest_price": "¥ 145",
       "median_price": "¥ 130",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 100,
       "buy_orders": 58,
@@ -1070,10 +1070,10 @@
     "JPY::Legendary Reforge Stone ×10": {
       "market_hash_name": "Legendary Reforge Stone ×10",
       "currency_code": "JPY",
-      "lowest_price": "¥ 158",
+      "lowest_price": "¥ 160",
       "median_price": "¥ 154",
       "volume": "134",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 124,
       "buy_orders": 60,
@@ -1088,7 +1088,7 @@
       "lowest_price": "¥ 75",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 15,
       "buy_orders": 21,
@@ -1118,7 +1118,7 @@
       "lowest_price": "¥ 98",
       "median_price": "¥ 117.50",
       "volume": "86",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 92,
       "buy_orders": 53,
@@ -1178,7 +1178,7 @@
       "lowest_price": "¥ 206",
       "median_price": "¥ 170",
       "volume": "9",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 146,
       "buy_orders": 26,
@@ -1223,7 +1223,7 @@
       "lowest_price": "¥ 359",
       "median_price": "¥ 330.58",
       "volume": "6",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 267,
       "buy_orders": 13,
@@ -1388,7 +1388,7 @@
       "lowest_price": "¥ 345",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 151,
       "buy_orders": 2,
@@ -1433,7 +1433,7 @@
       "lowest_price": "¥ 85",
       "median_price": "¥ 85",
       "volume": "20",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 25,
       "buy_orders": 5,
@@ -1463,7 +1463,7 @@
       "lowest_price": "¥ 42",
       "median_price": "¥ 49.04",
       "volume": "5",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 30,
       "buy_orders": 14,
@@ -1523,7 +1523,7 @@
       "lowest_price": "¥ 206",
       "median_price": "¥ 239",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 122,
       "buy_orders": 20,
@@ -1613,7 +1613,7 @@
       "lowest_price": "¥ 26",
       "median_price": "¥ 31.39",
       "volume": "16",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 25,
       "buy_orders": 40,
@@ -1628,7 +1628,7 @@
       "lowest_price": "¥ 204",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -1643,7 +1643,7 @@
       "lowest_price": "¥ 98",
       "median_price": "¥ 148.26",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 71,
       "buy_orders": 35,
@@ -1688,7 +1688,7 @@
       "lowest_price": "¥ 479",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 21,
       "buy_orders": 12,
@@ -1793,7 +1793,7 @@
       "lowest_price": "¥ 131",
       "median_price": "¥ 142.11",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 114,
       "buy_orders": 15,
@@ -1808,7 +1808,7 @@
       "lowest_price": "¥ 98",
       "median_price": "¥ 120.74",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 71,
       "buy_orders": 106,
@@ -1838,7 +1838,7 @@
       "lowest_price": "¥ 19",
       "median_price": "¥ 25.11",
       "volume": "42",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 13,
       "buy_orders": 5,
@@ -1883,7 +1883,7 @@
       "lowest_price": "¥ 61",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 26,
       "buy_orders": 1,
@@ -1913,7 +1913,7 @@
       "lowest_price": "¥ 50",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 15,
       "buy_orders": 11,
@@ -1958,7 +1958,7 @@
       "lowest_price": "¥ 20",
       "median_price": "¥ 7.24",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 8,
       "buy_orders": 25,
@@ -2000,10 +2000,10 @@
     "JPY::Legendary Reforge Stone ×5": {
       "market_hash_name": "Legendary Reforge Stone ×5",
       "currency_code": "JPY",
-      "lowest_price": "¥ 75",
+      "lowest_price": "¥ 69",
       "median_price": "¥ 72.44",
       "volume": "105",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 54,
       "buy_orders": 90,
@@ -2033,7 +2033,7 @@
       "lowest_price": "¥ 129",
       "median_price": "¥ 106.25",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 78,
       "buy_orders": 32,
@@ -2078,7 +2078,7 @@
       "lowest_price": "¥ 140",
       "median_price": "¥ 125.57",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 71,
       "buy_orders": 27,
@@ -2123,7 +2123,7 @@
       "lowest_price": "¥ 66",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 14,
       "buy_orders": 4,
@@ -2198,7 +2198,7 @@
       "lowest_price": "¥ 124",
       "median_price": "¥ 130",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 85,
       "buy_orders": 28,
@@ -2213,7 +2213,7 @@
       "lowest_price": "¥ 131",
       "median_price": "¥ 122",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 78,
       "buy_orders": 27,
@@ -2273,7 +2273,7 @@
       "lowest_price": "¥ 62",
       "median_price": "¥ 60.37",
       "volume": "5",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 50,
       "buy_orders": 15,
@@ -2318,7 +2318,7 @@
       "lowest_price": "¥ 108",
       "median_price": "¥ 187",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 76,
       "buy_orders": 18,
@@ -2408,7 +2408,7 @@
       "lowest_price": "¥ 25",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -2423,7 +2423,7 @@
       "lowest_price": "¥ 60",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -2453,7 +2453,7 @@
       "lowest_price": "¥ 113",
       "median_price": "¥ 62.12",
       "volume": "19",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 26,
       "buy_orders": 12,
@@ -2483,7 +2483,7 @@
       "lowest_price": "¥ 70",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 13,
       "buy_orders": 4,
@@ -2498,7 +2498,7 @@
       "lowest_price": "¥ 55",
       "median_price": "¥ 39",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 39,
       "buy_orders": 106,
@@ -2513,7 +2513,7 @@
       "lowest_price": "¥ 23",
       "median_price": "¥ 18.70",
       "volume": "7",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 20,
       "buy_orders": 15,
@@ -2573,7 +2573,7 @@
       "lowest_price": "¥ 54",
       "median_price": "¥ 84.24",
       "volume": "77",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 45,
       "buy_orders": 29,
@@ -2588,7 +2588,7 @@
       "lowest_price": "¥ 73",
       "median_price": "¥ 50",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 43,
       "buy_orders": 6,
@@ -2663,7 +2663,7 @@
       "lowest_price": "¥ 52",
       "median_price": "¥ 50.71",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 10,
       "buy_orders": 103,
@@ -2798,7 +2798,7 @@
       "lowest_price": "¥ 17",
       "median_price": "¥ 16.42",
       "volume": "5",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 16,
       "buy_orders": 43,
@@ -2963,7 +2963,7 @@
       "lowest_price": "¥ 32",
       "median_price": "¥ 10",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 10,
       "buy_orders": 101,
@@ -2990,10 +2990,10 @@
     "JPY::Legendary Forge Stone": {
       "market_hash_name": "Legendary Forge Stone",
       "currency_code": "JPY",
-      "lowest_price": "¥ 22",
+      "lowest_price": "¥ 21",
       "median_price": "¥ 30.18",
       "volume": "1,274",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 17,
       "buy_orders": 338,
@@ -3008,7 +3008,7 @@
       "lowest_price": "¥ 70",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 6,
       "buy_orders": 3,
@@ -3023,7 +3023,7 @@
       "lowest_price": "¥ 77",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 6,
       "buy_orders": 3,
@@ -3098,7 +3098,7 @@
       "lowest_price": "¥ 30",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -3203,7 +3203,7 @@
       "lowest_price": "¥ 30",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 19,
       "buy_orders": 18,
@@ -3263,7 +3263,7 @@
       "lowest_price": "¥ 28",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 19,
       "buy_orders": 106,
@@ -3338,7 +3338,7 @@
       "lowest_price": "¥ 89",
       "median_price": "¥ 83",
       "volume": "9",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 73,
       "buy_orders": 21,
@@ -3503,7 +3503,7 @@
       "lowest_price": "¥ 24",
       "median_price": "¥ 24.99",
       "volume": "5",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 19,
       "buy_orders": 36,
@@ -3608,7 +3608,7 @@
       "lowest_price": "¥ 60",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -3623,7 +3623,7 @@
       "lowest_price": "¥ 52",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -3668,7 +3668,7 @@
       "lowest_price": "¥ 45",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 15,
       "buy_orders": 59,
@@ -3713,7 +3713,7 @@
       "lowest_price": "¥ 22",
       "median_price": "¥ 21.97",
       "volume": "5",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 17,
       "buy_orders": 12,
@@ -3725,10 +3725,10 @@
     "JPY::Epic Creature Egg": {
       "market_hash_name": "Epic Creature Egg",
       "currency_code": "JPY",
-      "lowest_price": "¥ 32",
+      "lowest_price": "¥ 30",
       "median_price": "¥ 41.05",
       "volume": "131",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 28,
       "buy_orders": 139,
@@ -3755,10 +3755,10 @@
     "JPY::Mythic Lock Stone": {
       "market_hash_name": "Mythic Lock Stone",
       "currency_code": "JPY",
-      "lowest_price": "¥ 69",
+      "lowest_price": "¥ 72",
       "median_price": "¥ 78.46",
       "volume": "63",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 62,
       "buy_orders": 133,
@@ -3788,7 +3788,7 @@
       "lowest_price": "¥ 22",
       "median_price": "¥ 21.25",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 16,
       "buy_orders": 1,
@@ -3815,10 +3815,10 @@
     "JPY::Gift 2026": {
       "market_hash_name": "Gift 2026",
       "currency_code": "JPY",
-      "lowest_price": "¥ 37",
+      "lowest_price": "¥ 36",
       "median_price": "¥ 27.77",
       "volume": "160",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 22,
       "buy_orders": 294,
@@ -3845,10 +3845,10 @@
     "JPY::Jewel of Rejuvenation": {
       "market_hash_name": "Jewel of Rejuvenation",
       "currency_code": "JPY",
-      "lowest_price": "¥ 32",
+      "lowest_price": "¥ 33",
       "median_price": "¥ 30",
       "volume": "1,469",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 31,
       "buy_orders": 399,
@@ -3863,7 +3863,7 @@
       "lowest_price": "¥ 48",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -3878,7 +3878,7 @@
       "lowest_price": "¥ 30",
       "median_price": "¥ 22.82",
       "volume": "6",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 10,
       "buy_orders": 1,
@@ -3908,7 +3908,7 @@
       "lowest_price": "¥ 61",
       "median_price": "¥ 73.65",
       "volume": "21",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 50,
       "buy_orders": 46,
@@ -3938,7 +3938,7 @@
       "lowest_price": "¥ 11",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4013,7 +4013,7 @@
       "lowest_price": "¥ 64",
       "median_price": "¥ 73.65",
       "volume": "32",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 50,
       "buy_orders": 45,
@@ -4025,10 +4025,10 @@
     "JPY::Excellent Eclipse Ring": {
       "market_hash_name": "Excellent Eclipse Ring",
       "currency_code": "JPY",
-      "lowest_price": "¥ 61",
+      "lowest_price": "¥ 64",
       "median_price": "¥ 70.03",
       "volume": "18",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 46,
       "buy_orders": 38,
@@ -4043,7 +4043,7 @@
       "lowest_price": "¥ 76",
       "median_price": "¥ 76",
       "volume": "8",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 68,
       "buy_orders": 22,
@@ -4103,7 +4103,7 @@
       "lowest_price": "¥ 64",
       "median_price": "¥ 69.54",
       "volume": "32",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 49,
       "buy_orders": 40,
@@ -4133,7 +4133,7 @@
       "lowest_price": "¥ 66",
       "median_price": "¥ 72.32",
       "volume": "25",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 53,
       "buy_orders": 32,
@@ -4145,10 +4145,10 @@
     "JPY::Meteor Storm": {
       "market_hash_name": "Meteor Storm",
       "currency_code": "JPY",
-      "lowest_price": "¥ 49",
+      "lowest_price": "¥ 47",
       "median_price": "¥ 39",
       "volume": "23",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 38,
       "buy_orders": 156,
@@ -4163,7 +4163,7 @@
       "lowest_price": "¥ 22",
       "median_price": "¥ 20",
       "volume": "796",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 18,
       "buy_orders": 237,
@@ -4205,10 +4205,10 @@
     "JPY::Epic Reforge Stone ×10": {
       "market_hash_name": "Epic Reforge Stone ×10",
       "currency_code": "JPY",
-      "lowest_price": "¥ 11",
+      "lowest_price": "¥ 10",
       "median_price": "¥ 10.38",
       "volume": "70",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4238,7 +4238,7 @@
       "lowest_price": "¥ 22",
       "median_price": "¥ 24",
       "volume": "250",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 22,
       "buy_orders": 243,
@@ -4253,7 +4253,7 @@
       "lowest_price": "¥ 16",
       "median_price": "¥ 15.33",
       "volume": "45",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 11,
       "buy_orders": 113,
@@ -4268,7 +4268,7 @@
       "lowest_price": "¥ 108",
       "median_price": "¥ 98.76",
       "volume": "48",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 73,
       "buy_orders": 142,
@@ -4283,7 +4283,7 @@
       "lowest_price": "¥ 15",
       "median_price": "¥ 15.33",
       "volume": "69",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 13,
       "buy_orders": 74,
@@ -4298,7 +4298,7 @@
       "lowest_price": "¥ 8",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4328,7 +4328,7 @@
       "lowest_price": "¥ 18",
       "median_price": "¥ 19",
       "volume": "208",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 18,
       "buy_orders": 350,
@@ -4388,7 +4388,7 @@
       "lowest_price": "¥ 25",
       "median_price": "¥ 34.33",
       "volume": "28",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 23,
       "buy_orders": 90,
@@ -4403,7 +4403,7 @@
       "lowest_price": "¥ 170",
       "median_price": "¥ 118.32",
       "volume": "13",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 66,
       "buy_orders": 34,
@@ -4493,7 +4493,7 @@
       "lowest_price": "¥ 23",
       "median_price": "¥ 20.16",
       "volume": "135",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 16,
       "buy_orders": 37,
@@ -4508,7 +4508,7 @@
       "lowest_price": "¥ 7",
       "median_price": "¥ 6.28",
       "volume": "47",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 6,
       "buy_orders": 95,
@@ -4568,7 +4568,7 @@
       "lowest_price": "¥ 9",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4613,7 +4613,7 @@
       "lowest_price": "¥ 37",
       "median_price": "¥ 35",
       "volume": "45",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 31,
       "buy_orders": 73,
@@ -4628,7 +4628,7 @@
       "lowest_price": "¥ 22",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4643,7 +4643,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 6",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4658,7 +4658,7 @@
       "lowest_price": "¥ 11",
       "median_price": "¥ 8.93",
       "volume": "128",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 10,
       "buy_orders": 615,
@@ -4673,7 +4673,7 @@
       "lowest_price": "¥ 66",
       "median_price": "¥ 70.51",
       "volume": "452",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 55,
       "buy_orders": 194,
@@ -4703,7 +4703,7 @@
       "lowest_price": "¥ 11",
       "median_price": "¥ 10.35",
       "volume": "217",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 11,
       "buy_orders": 291,
@@ -4718,7 +4718,7 @@
       "lowest_price": "¥ 7",
       "median_price": "¥ 5.16",
       "volume": "40",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4730,10 +4730,10 @@
     "JPY::Legendary Reforge Stone": {
       "market_hash_name": "Legendary Reforge Stone",
       "currency_code": "JPY",
-      "lowest_price": "¥ 15",
+      "lowest_price": "¥ 14",
       "median_price": "¥ 14.49",
       "volume": "653",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 12,
       "buy_orders": 174,
@@ -4748,7 +4748,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 7",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4778,7 +4778,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4790,10 +4790,10 @@
     "JPY::Executioner's Mark · Lv. 1": {
       "market_hash_name": "Executioner's Mark · Lv. 1",
       "currency_code": "JPY",
-      "lowest_price": "¥ 25",
+      "lowest_price": "¥ 22",
       "median_price": "¥ 21.97",
       "volume": "17",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 22,
       "buy_orders": 125,
@@ -4820,10 +4820,10 @@
     "JPY::Cursed Jewel": {
       "market_hash_name": "Cursed Jewel",
       "currency_code": "JPY",
-      "lowest_price": "¥ 33",
+      "lowest_price": "¥ 27",
       "median_price": "¥ 33",
       "volume": "469",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 27,
       "buy_orders": 282,
@@ -4838,7 +4838,7 @@
       "lowest_price": "¥ 12",
       "median_price": "¥ 11.35",
       "volume": "8",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 10,
       "buy_orders": 308,
@@ -4853,7 +4853,7 @@
       "lowest_price": "¥ 26",
       "median_price": "¥ 25.11",
       "volume": "12",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 6,
       "buy_orders": 2,
@@ -4883,7 +4883,7 @@
       "lowest_price": "¥ 16",
       "median_price": "¥ 13.52",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 13,
       "buy_orders": 45,
@@ -4898,7 +4898,7 @@
       "lowest_price": "¥ 7",
       "median_price": "¥ 5.07",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4913,7 +4913,7 @@
       "lowest_price": "¥ 8",
       "median_price": "¥ 19.61",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 6,
       "buy_orders": 10,
@@ -4928,7 +4928,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -4973,7 +4973,7 @@
       "lowest_price": "¥ 10",
       "median_price": "¥ 12",
       "volume": "16",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 10,
       "buy_orders": 245,
@@ -5033,7 +5033,7 @@
       "lowest_price": "¥ 8",
       "median_price": "¥ 7",
       "volume": "193",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 8,
       "buy_orders": 287,
@@ -5168,7 +5168,7 @@
       "lowest_price": "¥ 8",
       "median_price": "¥ 7.49",
       "volume": "12",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5213,7 +5213,7 @@
       "lowest_price": "¥ 7",
       "median_price": "¥ 6.28",
       "volume": "107",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 7,
       "buy_orders": 177,
@@ -5228,7 +5228,7 @@
       "lowest_price": "¥ 53",
       "median_price": "¥ 53.75",
       "volume": "26",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 43,
       "buy_orders": 121,
@@ -5240,10 +5240,10 @@
     "JPY::Excellent Stone": {
       "market_hash_name": "Excellent Stone",
       "currency_code": "JPY",
-      "lowest_price": "¥ 11",
+      "lowest_price": "¥ 14",
       "median_price": "¥ 8",
       "volume": "107",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 7,
       "buy_orders": 61,
@@ -5258,7 +5258,7 @@
       "lowest_price": "¥ 8",
       "median_price": "¥ 9",
       "volume": "434",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 7,
       "buy_orders": 15,
@@ -5273,7 +5273,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 5.07",
       "volume": "24",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5363,7 +5363,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 5.31",
       "volume": "6",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 6,
       "buy_orders": 30,
@@ -5378,7 +5378,7 @@
       "lowest_price": "¥ 30",
       "median_price": "¥ 12",
       "volume": "31",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 11,
       "buy_orders": 83,
@@ -5468,7 +5468,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5483,7 +5483,7 @@
       "lowest_price": "¥ 7",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5588,7 +5588,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 6",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5618,7 +5618,7 @@
       "lowest_price": "¥ 7",
       "median_price": "¥ 8",
       "volume": "17",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5633,7 +5633,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 5.07",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5648,7 +5648,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 4.96",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5663,7 +5663,7 @@
       "lowest_price": "¥ 9",
       "median_price": "¥ 9.72",
       "volume": "48",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 8,
       "buy_orders": 85,
@@ -5843,7 +5843,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5888,7 +5888,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 6",
       "volume": "16",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5933,7 +5933,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5963,7 +5963,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -5993,7 +5993,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6023,7 +6023,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6068,7 +6068,7 @@
       "lowest_price": "¥ 7",
       "median_price": "¥ 6",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6098,7 +6098,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6113,7 +6113,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6293,7 +6293,7 @@
       "lowest_price": "¥ 8",
       "median_price": "¥ 6",
       "volume": "14",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6308,7 +6308,7 @@
       "lowest_price": "¥ 14",
       "median_price": "¥ 8",
       "volume": "10",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 12,
       "buy_orders": 45,
@@ -6323,7 +6323,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6338,7 +6338,7 @@
       "lowest_price": "¥ 7",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6443,7 +6443,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 6",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6503,7 +6503,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6563,7 +6563,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6578,7 +6578,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6608,7 +6608,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 4.85",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6623,7 +6623,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6638,7 +6638,7 @@
       "lowest_price": "¥ 8",
       "median_price": "¥ 5.55",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 7,
       "buy_orders": 33,
@@ -6653,7 +6653,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6818,7 +6818,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6833,7 +6833,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 3.74",
       "volume": "12",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6863,7 +6863,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6893,7 +6893,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6938,7 +6938,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6968,7 +6968,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 6",
       "volume": "50",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -6998,7 +6998,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 6",
       "volume": "17",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -7013,7 +7013,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 6",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -7103,7 +7103,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -7133,7 +7133,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 5.07",
       "volume": "15",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -7223,7 +7223,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 4.99",
       "volume": "28",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -7283,7 +7283,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 5.07",
       "volume": "8",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -7388,7 +7388,7 @@
       "lowest_price": "¥ 696",
       "median_price": "¥ 343.25",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 260,
       "buy_orders": 21,
@@ -7523,7 +7523,7 @@
       "lowest_price": "¥ 602",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 123,
       "buy_orders": 8,
@@ -7793,7 +7793,7 @@
       "lowest_price": "¥ 46",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -7808,7 +7808,7 @@
       "lowest_price": "¥ 32",
       "median_price": "¥ 21.13",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 16,
       "buy_orders": 20,
@@ -7838,7 +7838,7 @@
       "lowest_price": "¥ 7",
       "median_price": "¥ 7",
       "volume": "12",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 6,
       "buy_orders": 94,
@@ -7853,7 +7853,7 @@
       "lowest_price": "¥ 98",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 25,
       "buy_orders": 5,
@@ -7883,7 +7883,7 @@
       "lowest_price": "¥ 39",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -7898,7 +7898,7 @@
       "lowest_price": "¥ 6",
       "median_price": "¥ 4.99",
       "volume": "13",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -8048,7 +8048,7 @@
       "lowest_price": "¥ 483",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 219,
       "buy_orders": 2,
@@ -8243,7 +8243,7 @@
       "lowest_price": "¥ 446",
       "median_price": "¥ 482.46",
       "volume": "10",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 390,
       "buy_orders": 18,
@@ -8273,7 +8273,7 @@
       "lowest_price": "¥ 1,861",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 967,
       "buy_orders": 5,
@@ -8423,7 +8423,7 @@
       "lowest_price": "¥ 13,402",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 5989,
       "buy_orders": 1128,
@@ -8438,7 +8438,7 @@
       "lowest_price": "¥ 48",
       "median_price": "¥ 19.41",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -8453,7 +8453,7 @@
       "lowest_price": "¥ 49",
       "median_price": "¥ 23.42",
       "volume": "9",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 14,
       "buy_orders": 26,
@@ -8498,7 +8498,7 @@
       "lowest_price": "¥ 12",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 6,
       "buy_orders": 1,
@@ -8513,7 +8513,7 @@
       "lowest_price": "¥ 122",
       "median_price": "¥ 107",
       "volume": "20",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 76,
       "buy_orders": 53,
@@ -8543,7 +8543,7 @@
       "lowest_price": "¥ 77",
       "median_price": "¥ 30",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 14,
       "buy_orders": 20,
@@ -8558,7 +8558,7 @@
       "lowest_price": "¥ 72",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 22,
       "buy_orders": 5,
@@ -8573,7 +8573,7 @@
       "lowest_price": "¥ 217",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -8633,7 +8633,7 @@
       "lowest_price": "¥ 1,329",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 21,
       "buy_orders": 1,
@@ -8663,7 +8663,7 @@
       "lowest_price": "¥ 121",
       "median_price": "¥ 88.86",
       "volume": "10",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 75,
       "buy_orders": 17,
@@ -8708,7 +8708,7 @@
       "lowest_price": "¥ 45",
       "median_price": "¥ 42.02",
       "volume": "3",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 13,
       "buy_orders": 2,
@@ -8768,7 +8768,7 @@
       "lowest_price": "¥ 3,000",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 300,
       "buy_orders": 1,
@@ -8780,10 +8780,10 @@
     "JPY::Silver Lucky Voxel Coin": {
       "market_hash_name": "Silver Lucky Voxel Coin",
       "currency_code": "JPY",
-      "lowest_price": "¥ 84",
+      "lowest_price": "¥ 117",
       "median_price": "¥ 189.37",
       "volume": "122",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 41,
       "buy_orders": 97,
@@ -8795,10 +8795,10 @@
     "JPY::Copper Lucky Voxel Coin": {
       "market_hash_name": "Copper Lucky Voxel Coin",
       "currency_code": "JPY",
-      "lowest_price": "¥ 222",
+      "lowest_price": "¥ 207",
       "median_price": "¥ 210.86",
       "volume": "166",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 130,
       "buy_orders": 114,
@@ -8813,7 +8813,7 @@
       "lowest_price": "¥ 4,540",
       "median_price": "¥ 3,380.61",
       "volume": "16",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 3322,
       "buy_orders": 20,
@@ -8828,7 +8828,7 @@
       "lowest_price": "¥ 130",
       "median_price": "¥ 85",
       "volume": "6",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 96,
       "buy_orders": 3,
@@ -8843,7 +8843,7 @@
       "lowest_price": "¥ 24",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -8858,7 +8858,7 @@
       "lowest_price": "¥ 85",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -8871,12 +8871,14 @@
       "lowest_price": "¥ 726",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 250,
       "buy_orders": 7,
-      "buy_at": 1798390051,
-      "buy_source": "collector"
+      "buy_at": 1798394465,
+      "buy_source": "item_page",
+      "detail_at": 1798394465,
+      "sold_24h": 0
     },
     "JPY::Ankharys Chest": {
       "market_hash_name": "Ankharys Chest",
@@ -8884,7 +8886,7 @@
       "lowest_price": "¥ 35",
       "median_price": "¥ 44.91",
       "volume": "29",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 27,
       "buy_orders": 45,
@@ -8899,7 +8901,7 @@
       "lowest_price": "¥ 204",
       "median_price": "¥ 230",
       "volume": "9",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 119,
       "buy_orders": 5,
@@ -8912,14 +8914,16 @@
       "market_hash_name": "Uran Gold",
       "currency_code": "JPY",
       "lowest_price": "¥ 2,954",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 1,883.48",
+      "volume": "1",
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 1779,
       "buy_orders": 13,
-      "buy_at": 1798390200,
-      "buy_source": "collector"
+      "buy_at": 1798394482,
+      "buy_source": "item_page",
+      "detail_at": 1798394482,
+      "sold_24h": 1
     },
     "JPY::Excellent Colossal Candy Cane": {
       "market_hash_name": "Excellent Colossal Candy Cane",
@@ -8927,12 +8931,14 @@
       "lowest_price": "¥ 266",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 21,
       "buy_orders": 4,
-      "buy_at": 1798390233,
-      "buy_source": "collector"
+      "buy_at": 1798394500,
+      "buy_source": "item_page",
+      "detail_at": 1798394500,
+      "sold_24h": 0
     },
     "JPY::Excellent Snow Guardian Boots": {
       "market_hash_name": "Excellent Snow Guardian Boots",
@@ -8940,7 +8946,7 @@
       "lowest_price": "¥ 722",
       "median_price": "¥ 241.58",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 21,
       "buy_orders": 4,
@@ -8955,12 +8961,14 @@
       "lowest_price": "¥ 1,160",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 21,
       "buy_orders": 1,
-      "buy_at": 1798390220,
-      "buy_source": "collector"
+      "buy_at": 1798394494,
+      "buy_source": "item_page",
+      "detail_at": 1798394494,
+      "sold_24h": 0
     },
     "JPY::Epic Advanced Reforge Stone": {
       "market_hash_name": "Epic Advanced Reforge Stone",
@@ -8968,7 +8976,7 @@
       "lowest_price": "¥ 9",
       "median_price": "¥ 17.39",
       "volume": "42",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 6,
       "buy_orders": 10,
@@ -8983,7 +8991,7 @@
       "lowest_price": "¥ 6",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -8996,7 +9004,7 @@
       "lowest_price": "¥ 49",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 35,
       "buy_orders": 60,
@@ -9009,7 +9017,7 @@
       "lowest_price": "¥ 967",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 123,
       "buy_orders": 12,
@@ -9024,7 +9032,7 @@
       "lowest_price": "¥ 291",
       "median_price": "¥ 274.21",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 243,
       "buy_orders": 4,
@@ -9039,7 +9047,7 @@
       "lowest_price": "¥ 61",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 30,
       "buy_orders": 3,
@@ -9052,7 +9060,7 @@
       "lowest_price": "¥ 199",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -9067,7 +9075,7 @@
       "lowest_price": "¥ 605",
       "median_price": "¥ 532.12",
       "volume": "1",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -9082,12 +9090,14 @@
       "lowest_price": "¥ 967",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 192,
       "buy_orders": 2,
-      "buy_at": 1798389994,
-      "buy_source": "collector"
+      "buy_at": 1798394426,
+      "buy_source": "item_page",
+      "detail_at": 1798394426,
+      "sold_24h": 0
     },
     "JPY::Solar Orbit · Superior Grade": {
       "market_hash_name": "Solar Orbit · Superior Grade",
@@ -9095,7 +9105,7 @@
       "lowest_price": "¥ 58",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 49,
       "buy_orders": 8,
@@ -9108,27 +9118,31 @@
       "market_hash_name": "Darkanita Helm (Excellent)",
       "currency_code": "JPY",
       "lowest_price": "¥ 300",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 228",
+      "volume": "1",
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 122,
       "buy_orders": 7,
-      "buy_at": 1798390245,
-      "buy_source": "collector"
+      "buy_at": 1798394506,
+      "buy_source": "item_page",
+      "detail_at": 1798394506,
+      "sold_24h": 1
     },
     "JPY::Legendary Advanced Reforge Stone": {
       "market_hash_name": "Legendary Advanced Reforge Stone",
       "currency_code": "JPY",
       "lowest_price": "¥ 31",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 34.77",
+      "volume": "124",
+      "fetched_at": 1798394411,
       "status": "ok",
-      "buy_price": 30,
-      "buy_orders": 26,
-      "buy_at": 1798390019,
-      "buy_source": "collector"
+      "buy_price": 27,
+      "buy_orders": 25,
+      "buy_at": 1798394446,
+      "buy_source": "item_page",
+      "detail_at": 1798394446,
+      "sold_24h": 124
     },
     "JPY::Legendary Matter Core": {
       "market_hash_name": "Legendary Matter Core",
@@ -9136,7 +9150,7 @@
       "lowest_price": "¥ 2,290",
       "median_price": "¥ 2,776.93",
       "volume": "75",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 2175,
       "buy_orders": 14,
@@ -9151,7 +9165,7 @@
       "lowest_price": "¥ 42",
       "median_price": "¥ 42.86",
       "volume": "7",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 34,
       "buy_orders": 82,
@@ -9166,7 +9180,7 @@
       "lowest_price": "¥ 478",
       "median_price": "¥ 301.84",
       "volume": "4",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 315,
       "buy_orders": 14,
@@ -9181,7 +9195,7 @@
       "lowest_price": "¥ 146",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -9192,14 +9206,16 @@
       "market_hash_name": "Critical Guard Gem · Tier 4",
       "currency_code": "JPY",
       "lowest_price": "¥ 30",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 23.91",
+      "volume": "7",
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 13,
       "buy_orders": 7,
-      "buy_at": 1798390006,
-      "buy_source": "collector"
+      "buy_at": 1798394433,
+      "buy_source": "item_page",
+      "detail_at": 1798394433,
+      "sold_24h": 7
     },
     "JPY::Critical Guard Gem · Tier 5": {
       "market_hash_name": "Critical Guard Gem · Tier 5",
@@ -9207,12 +9223,14 @@
       "lowest_price": "¥ 1,594",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 19,
       "buy_orders": 1,
-      "buy_at": 1798390083,
-      "buy_source": "collector"
+      "buy_at": 1798394476,
+      "buy_source": "item_page",
+      "detail_at": 1798394476,
+      "sold_24h": 0
     },
     "JPY::Legendary · Ankharys Eclipse Sabatons +0": {
       "market_hash_name": "Legendary · Ankharys Eclipse Sabatons +0",
@@ -9220,12 +9238,14 @@
       "lowest_price": "¥ 96",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
-      "buy_at": 1798390045,
-      "buy_source": "collector"
+      "buy_at": 1798394459,
+      "buy_source": "item_page",
+      "detail_at": 1798394459,
+      "sold_24h": 0
     },
     "JPY::Legendary · Ankharys Eclipse Cuirass +0": {
       "market_hash_name": "Legendary · Ankharys Eclipse Cuirass +0",
@@ -9233,12 +9253,14 @@
       "lowest_price": "¥ 45",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 15,
       "buy_orders": 10,
-      "buy_at": 1798390070,
-      "buy_source": "collector"
+      "buy_at": 1798394470,
+      "buy_source": "item_page",
+      "detail_at": 1798394470,
+      "sold_24h": 0
     },
     "JPY::Legendary · Wings of Cataclysm S1 +0": {
       "market_hash_name": "Legendary · Wings of Cataclysm S1 +0",
@@ -9246,7 +9268,7 @@
       "lowest_price": "¥ 388",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 315,
       "buy_orders": 6,
@@ -9261,7 +9283,7 @@
       "lowest_price": "¥ 670",
       "median_price": "¥ 783.68",
       "volume": "27",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 555,
       "buy_orders": 37,
@@ -9276,7 +9298,7 @@
       "lowest_price": "¥ 499",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 19,
       "buy_orders": 1,
@@ -9291,12 +9313,14 @@
       "lowest_price": "¥ 98",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
-      "buy_at": 1798390298,
-      "buy_source": "collector"
+      "buy_at": 1798394519,
+      "buy_source": "item_page",
+      "detail_at": 1798394519,
+      "sold_24h": 0
     },
     "JPY::Gladiator Gem · Tier 5": {
       "market_hash_name": "Gladiator Gem · Tier 5",
@@ -9304,7 +9328,7 @@
       "lowest_price": "¥ 700",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
@@ -9319,7 +9343,7 @@
       "lowest_price": "¥ 3,000",
       "median_price": "¥ 2,850",
       "volume": "2",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 1807,
       "buy_orders": 7,
@@ -9334,7 +9358,7 @@
       "lowest_price": "¥ 1,611",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 243,
       "buy_orders": 6,
@@ -9364,12 +9388,14 @@
       "lowest_price": "¥ 122",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 0,
       "buy_orders": 0,
-      "buy_at": 1798390323,
-      "buy_source": "collector"
+      "buy_at": 1798394538,
+      "buy_source": "item_page",
+      "detail_at": 1798394538,
+      "sold_24h": 0
     },
     "JPY::Infernal Stone": {
       "market_hash_name": "Infernal Stone",
@@ -9377,7 +9403,7 @@
       "lowest_price": "¥ 28",
       "median_price": "¥ 43.70",
       "volume": "90",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 35,
       "buy_orders": 33,
@@ -9392,7 +9418,7 @@
       "lowest_price": "¥ 73",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394411,
       "status": "ok",
       "buy_price": 49,
       "buy_orders": 1,
@@ -9566,14 +9592,16 @@
       "market_hash_name": "Astralwind Bow I +10",
       "currency_code": "JPY",
       "lowest_price": "¥ 167",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 96.59",
+      "volume": "2",
+      "fetched_at": 1798394532,
       "status": "ok",
       "buy_price": 73,
       "buy_orders": 5,
-      "buy_at": 1798390317,
-      "buy_source": "collector"
+      "buy_at": 1798394532,
+      "buy_source": "item_page",
+      "detail_at": 1798394532,
+      "sold_24h": 2
     },
     "JPY::Briarfin Boots +10": {
       "market_hash_name": "Briarfin Boots +10",
@@ -9624,14 +9652,16 @@
       "market_hash_name": "RELENTLESS BARRAGE · Superior Grade",
       "currency_code": "JPY",
       "lowest_price": "¥ 363",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 118.02",
+      "volume": "7",
+      "fetched_at": 1798394525,
       "status": "ok",
       "buy_price": 73,
       "buy_orders": 5,
-      "buy_at": 1798390304,
-      "buy_source": "collector"
+      "buy_at": 1798394525,
+      "buy_source": "item_page",
+      "detail_at": 1798394525,
+      "sold_24h": 7
     },
     "JPY::Earring of Justice +10": {
       "market_hash_name": "Earring of Justice +10",
@@ -9751,14 +9781,16 @@
       "market_hash_name": "Crimson Manalite",
       "currency_code": "JPY",
       "lowest_price": "¥ 1,499",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 470",
+      "volume": "1",
+      "fetched_at": 1798394488,
       "status": "ok",
       "buy_price": 499,
       "buy_orders": 8,
-      "buy_at": 1798390213,
-      "buy_source": "collector"
+      "buy_at": 1798394488,
+      "buy_source": "item_page",
+      "detail_at": 1798394488,
+      "sold_24h": 1
     },
     "JPY::Tide Oracle Helm +0": {
       "market_hash_name": "Tide Oracle Helm +0",
@@ -10088,14 +10120,16 @@
       "market_hash_name": "Resilience Gem · Tier 4",
       "currency_code": "JPY",
       "lowest_price": "¥ 122",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 13.28",
+      "volume": "7",
+      "fetched_at": 1798394440,
       "status": "ok",
       "buy_price": 14,
       "buy_orders": 26,
-      "buy_at": 1798390013,
-      "buy_source": "collector"
+      "buy_at": 1798394440,
+      "buy_source": "item_page",
+      "detail_at": 1798394440,
+      "sold_24h": 7
     },
     "JPY::Resilience Gem · Tier 5": {
       "market_hash_name": "Resilience Gem · Tier 5",
@@ -10206,25 +10240,29 @@
       "lowest_price": "¥ 25",
       "median_price": "",
       "volume": "",
-      "fetched_at": 1798392717,
+      "fetched_at": 1798394419,
       "status": "ok",
       "buy_price": 14,
       "buy_orders": 16,
-      "buy_at": 1798389987,
-      "buy_source": "collector"
+      "buy_at": 1798394419,
+      "buy_source": "item_page",
+      "detail_at": 1798394419,
+      "sold_24h": 0
     },
     "JPY::Limiter Stone": {
       "market_hash_name": "Limiter Stone",
       "currency_code": "JPY",
       "lowest_price": "¥ 20",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 18",
+      "volume": "354",
+      "fetched_at": 1798394453,
       "status": "ok",
       "buy_price": 20,
       "buy_orders": 145,
-      "buy_at": 1798390025,
-      "buy_source": "collector"
+      "buy_at": 1798394453,
+      "buy_source": "item_page",
+      "detail_at": 1798394453,
+      "sold_24h": 354
     },
     "JPY::Sunturn Ring +10": {
       "market_hash_name": "Sunturn Ring +10",
@@ -10333,14 +10371,16 @@
       "market_hash_name": "Jewel of the Soul ×10",
       "currency_code": "JPY",
       "lowest_price": "¥ 831",
-      "median_price": "",
-      "volume": "",
-      "fetched_at": 1798392717,
+      "median_price": "¥ 583.53",
+      "volume": "2",
+      "fetched_at": 1798394512,
       "status": "ok",
       "buy_price": 450,
       "buy_orders": 18,
-      "buy_at": 1798390291,
-      "buy_source": "collector"
+      "buy_at": 1798394512,
+      "buy_source": "item_page",
+      "detail_at": 1798394512,
+      "sold_24h": 2
     },
     "JPY::Astral Mirror Ring +10": {
       "market_hash_name": "Astral Mirror Ring +10",
@@ -10660,350 +10700,350 @@
   },
   "attempts": {},
   "list_status": {
-    "attempted_at": 1798392717,
-    "total_count": 641,
-    "collected": 641,
-    "complete": true,
+    "attempted_at": 1798394411,
+    "total_count": 0,
+    "collected": 240,
+    "complete": false,
     "added": 0,
     "completed_at": 1798392717,
-    "yen": 641
+    "yen": 240
   },
   "listings": {
     "Gift 2026": {
-      "sell_listings": 122,
-      "seen_at": 1798392717
+      "sell_listings": 124,
+      "seen_at": 1798394411
     },
     "Albaros": {
-      "sell_listings": 11,
-      "seen_at": 1798392717
+      "sell_listings": 10,
+      "seen_at": 1798394411
     },
     "Berserker Stone": {
       "sell_listings": 193,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Bigimpact": {
       "sell_listings": 249,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Dark Mage Stone": {
       "sell_listings": 149,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Aurora Earring": {
       "sell_listings": 43,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Celestial Orb": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Celestial Grimoire": {
       "sell_listings": 13,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Solar Phoenix Staff": {
       "sell_listings": 19,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Stormheart Earring": {
-      "sell_listings": 36,
-      "seen_at": 1798392717
+      "sell_listings": 37,
+      "seen_at": 1798394411
     },
     "Excellent Astral Wand": {
       "sell_listings": 22,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Eclipse Dragon Staff": {
       "sell_listings": 19,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Firetraker": {
-      "sell_listings": 49,
-      "seen_at": 1798392717
+      "sell_listings": 48,
+      "seen_at": 1798394411
     },
     "Helper UFO": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Hunter Stone": {
       "sell_listings": 61,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Illusionist Stone": {
-      "sell_listings": 117,
-      "seen_at": 1798392717
+      "sell_listings": 120,
+      "seen_at": 1798394411
     },
     "Silver Lucky Voxel Coin": {
-      "sell_listings": 47,
-      "seen_at": 1798392717
+      "sell_listings": 8,
+      "seen_at": 1798394411
     },
     "Copper Lucky Voxel Coin": {
-      "sell_listings": 5,
-      "seen_at": 1798392717
+      "sell_listings": 8,
+      "seen_at": 1798394411
     },
     "Manalite": {
       "sell_listings": 16,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Mythic Lock Stone": {
-      "sell_listings": 75,
-      "seen_at": 1798392717
+      "sell_listings": 72,
+      "seen_at": 1798394411
     },
     "Paladin Stone": {
       "sell_listings": 182,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Protection Stone": {
       "sell_listings": 1038,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Sniper Stone": {
-      "sell_listings": 35,
-      "seen_at": 1798392717
+      "sell_listings": 36,
+      "seen_at": 1798394411
     },
     "Swordancer": {
       "sell_listings": 120,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Tarantulest": {
       "sell_listings": 23,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Uran": {
       "sell_listings": 4,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Zairak": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Arcane Familiar": {
-      "sell_listings": 28,
-      "seen_at": 1798392717
+      "sell_listings": 27,
+      "seen_at": 1798394411
     },
     "Arcane Familiar · Superior Grade": {
       "sell_listings": 6,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Arcane Familiar · Medium Grade": {
       "sell_listings": 25,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Arcane Ray": {
       "sell_listings": 26,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Arcane Ray · Superior Grade": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Arcane Ray · Medium Grade": {
       "sell_listings": 33,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Albaro Horn": {
       "sell_listings": 198,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Albaro Horn ×5": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Arrow Rain": {
       "sell_listings": 21,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "ARROW RAIN · Superior Grade": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "ARROW RAIN · Medium Grade": {
-      "sell_listings": 26,
-      "seen_at": 1798392717
+      "sell_listings": 27,
+      "seen_at": 1798394411
     },
     "Ankharys Solar Jackal": {
       "sell_listings": 6,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Ankharys Chest": {
       "sell_listings": 40,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Crown of Ankharys": {
       "sell_listings": 21,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Uncommon Creature Egg": {
-      "sell_listings": 275,
-      "seen_at": 1798392717
+      "sell_listings": 276,
+      "seen_at": 1798394411
     },
     "Uncommon Matter Core": {
       "sell_listings": 23,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Uncommon Matter Core ×10": {
       "sell_listings": 10,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Uncommon Matter Core ×5": {
       "sell_listings": 14,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Umbra Moth Staff": {
       "sell_listings": 40,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Umbra Moth Staff +10": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Windrunner": {
-      "sell_listings": 15,
-      "seen_at": 1798392717
+      "sell_listings": 16,
+      "seen_at": 1798394411
     },
     "WINDRUNNER · Medium Grade": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Uran Horn": {
       "sell_listings": 50,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Uran Gold": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Uran Bone": {
-      "sell_listings": 98,
-      "seen_at": 1798392717
+      "sell_listings": 100,
+      "seen_at": 1798394411
     },
     "Uran Obsidian": {
       "sell_listings": 6,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Phoenix Ring": {
       "sell_listings": 31,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Celestial Sovereign Bow": {
       "sell_listings": 13,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Staff of the Storm Throne": {
       "sell_listings": 15,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Star Devourer Eclipse Staff": {
       "sell_listings": 17,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Time Ring": {
       "sell_listings": 33,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Crystal Sovereign Axe": {
       "sell_listings": 16,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Crystal Dragon Grimoire": {
       "sell_listings": 17,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Crimson Dragon Bow": {
       "sell_listings": 11,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Eclipse Ring": {
-      "sell_listings": 20,
-      "seen_at": 1798392717
+      "sell_listings": 19,
+      "seen_at": 1798394411
     },
     "Excellent Thunderlord Greatsword": {
       "sell_listings": 9,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Stone": {
-      "sell_listings": 123,
-      "seen_at": 1798392717
+      "sell_listings": 102,
+      "seen_at": 1798394411
     },
     "Excellent Candy Shotgun": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Chromatic Christmas Orb": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Colossal Candy Cane": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Snow Guardian Boots": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Snow Guardian Chestplate": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Snow Guardian Legguards": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Epic Creature Egg": {
       "sell_listings": 68,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Epic Forge Stone": {
       "sell_listings": 150,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Epic Forge Stone ×10": {
-      "sell_listings": 327,
-      "seen_at": 1798392717
+      "sell_listings": 312,
+      "seen_at": 1798394411
     },
     "Epic Forge Stone ×5": {
       "sell_listings": 94,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Epic Advanced Reforge Stone": {
       "sell_listings": 70,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Epic Advanced Upgrade Stone": {
       "sell_listings": 323,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Epic Matter Core": {
       "sell_listings": 39,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Epic Matter Core ×10": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Epic Matter Core ×5": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Epic Reforge Stone": {
-      "sell_listings": 692,
-      "seen_at": 1798392717
+      "sell_listings": 693,
+      "seen_at": 1798394411
     },
     "Epic Reforge Stone ×10": {
-      "sell_listings": 127,
-      "seen_at": 1798392717
+      "sell_listings": 128,
+      "seen_at": 1798394411
     },
     "Epic Reforge Stone ×5": {
       "sell_listings": 104,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Aether Barrier": {
       "sell_listings": 21,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Aether Barrier · Superior Grade": {
-      "sell_listings": 4,
-      "seen_at": 1798392717
+      "sell_listings": 5,
+      "seen_at": 1798394411
     },
     "Aether Barrier · Medium Grade": {
       "sell_listings": 0,
@@ -11011,463 +11051,463 @@
     },
     "Aether Bloom": {
       "sell_listings": 78,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Aether Bloom · Superior Grade": {
       "sell_listings": 8,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Aether Bloom · Medium Grade": {
       "sell_listings": 30,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Aurora Earring": {
       "sell_listings": 66,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Aurora Prism Earring +0": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Aurora Prism Earring +0": {
       "sell_listings": 4,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Candy Shotgun": {
       "sell_listings": 9,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Christmas Lights Bow": {
       "sell_listings": 18,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Christmas Lights Bow +10": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Critical Damage Gem · Tier 3": {
-      "sell_listings": 95,
-      "seen_at": 1798392717
+      "sell_listings": 96,
+      "seen_at": 1798394411
     },
     "Critical Damage Gem · Tier 4": {
       "sell_listings": 10,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Chromatic Christmas Orb": {
       "sell_listings": 4,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Cooldown Gem · Tier 3": {
       "sell_listings": 51,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Cobra Eye": {
       "sell_listings": 9,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Common Creature Egg": {
       "sell_listings": 316,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Common Matter Core": {
       "sell_listings": 24,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Common Matter Core ×10": {
       "sell_listings": 26,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Common Matter Core ×5": {
       "sell_listings": 17,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Cyclops Mace": {
-      "sell_listings": 18,
-      "seen_at": 1798392717
+      "sell_listings": 19,
+      "seen_at": 1798394411
     },
     "Shiny Common Creature Egg": {
       "sell_listings": 32,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Shiny Rare Creature Egg": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Shield Gem · Tier 3": {
       "sell_listings": 75,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Shield Gem · Tier 4": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Gingerbread Sword": {
       "sell_listings": 8,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Skill Gem · Tier 4": {
       "sell_listings": 4,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Skill Gem · Tier 5": {
       "sell_listings": 4,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Superhero": {
       "sell_listings": 39,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "SUPERHERO · Medium Grade": {
       "sell_listings": 4,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Gelatinous Heart": {
       "sell_listings": 21,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Socket Stone": {
-      "sell_listings": 1124,
-      "seen_at": 1798392717
+      "sell_listings": 1125,
+      "seen_at": 1798394411
     },
     "Solar Orbit": {
-      "sell_listings": 30,
-      "seen_at": 1798392717
+      "sell_listings": 31,
+      "seen_at": 1798394411
     },
     "Solar Orbit · Superior Grade": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Solar Orbit · Medium Grade": {
       "sell_listings": 28,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Diamond Chest": {
       "sell_listings": 61,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Diamond Key": {
       "sell_listings": 90,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Damage Gem · Tier 3": {
-      "sell_listings": 64,
-      "seen_at": 1798392717
+      "sell_listings": 65,
+      "seen_at": 1798394411
     },
     "Damage Gem · Tier 4": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Darkanita Helm": {
       "sell_listings": 8,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Darkanita Helm (Excellent)": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Darkanita Lithic Wings S1": {
       "sell_listings": 9,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Darkanita Cuirass": {
       "sell_listings": 8,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Darkanita Cuirass (Excellent)": {
       "sell_listings": 4,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Darkanita Greaves": {
       "sell_listings": 13,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Darkanita Greaves (Excellent)": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Darkanita Sabatons": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Chain Lightning": {
       "sell_listings": 22,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Chain Lightning · Superior Grade": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Chain Lightning · Medium Grade": {
       "sell_listings": 26,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Troll Club": {
       "sell_listings": 15,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Drankanto's Fang": {
       "sell_listings": 51,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Drankanto's Fang": {
-      "sell_listings": 14,
-      "seen_at": 1798392717
+      "sell_listings": 13,
+      "seen_at": 1798394411
     },
     "Drop Gem · Tier 3": {
-      "sell_listings": 51,
-      "seen_at": 1798392717
+      "sell_listings": 52,
+      "seen_at": 1798394411
     },
     "Halloween Pumpkin Chest": {
       "sell_listings": 62,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Vital Energy": {
       "sell_listings": 45,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Backpack Plus": {
-      "sell_listings": 7,
-      "seen_at": 1798392717
+      "sell_listings": 6,
+      "seen_at": 1798394411
     },
     "Backpack Expander": {
       "sell_listings": 81,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Firearbok": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Black Sun Helm": {
       "sell_listings": 30,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Manalite Scale": {
-      "sell_listings": 89,
-      "seen_at": 1798392717
+      "sell_listings": 90,
+      "seen_at": 1798394411
     },
     "Mythic Advanced Upgrade Stone": {
       "sell_listings": 327,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Meteor Storm": {
-      "sell_listings": 25,
-      "seen_at": 1798392717
+      "sell_listings": 26,
+      "seen_at": 1798394411
     },
     "Meteor Storm · Superior Grade": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Meteor Storm · Medium Grade": {
       "sell_listings": 26,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Grade Seal": {
-      "sell_listings": 183,
-      "seen_at": 1798392717
+      "sell_listings": 187,
+      "seen_at": 1798394411
     },
     "Rare Creature Egg": {
-      "sell_listings": 224,
-      "seen_at": 1798392717
+      "sell_listings": 222,
+      "seen_at": 1798394411
     },
     "Rare Matter Core": {
       "sell_listings": 12,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary · Astral Archmage +0": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary Advanced Reforge Stone": {
       "sell_listings": 68,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary Advanced Upgrade Stone": {
       "sell_listings": 225,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary Matter Core": {
       "sell_listings": 14,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Vulkaroth's Chest": {
       "sell_listings": 12,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Heart of Vulkaroth": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Phoenix Heart · Lv. 1": {
       "sell_listings": 17,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Phoenix Ring": {
-      "sell_listings": 51,
-      "seen_at": 1798392717
+      "sell_listings": 50,
+      "seen_at": 1798394411
     },
     "Phoenixwing Bow +0": {
       "sell_listings": 48,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Phoenixwing Bow +10": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Phoenixwing Bow I +10": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Worldtree Bow": {
       "sell_listings": 15,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Worldtree Bow": {
       "sell_listings": 16,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Tortoise Talisman · Lv. 1": {
       "sell_listings": 120,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Critical Guard Gem · Tier 4": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Critical Guard Gem · Tier 5": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary · Ankharys Eclipse Helm +0": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary · Ankharys Eclipse Sabatons +0": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary · Ankharys Eclipse Cuirass +0": {
       "sell_listings": 10,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary · Ankharys Eclipse Greaves +0": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary · Wings of Cataclysm S1 +0": {
       "sell_listings": 4,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary Creature Egg": {
       "sell_listings": 11,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary Runic Stone": {
-      "sell_listings": 256,
-      "seen_at": 1798392717
+      "sell_listings": 249,
+      "seen_at": 1798394411
     },
     "Legendary Reforge Stone": {
-      "sell_listings": 272,
-      "seen_at": 1798392717
+      "sell_listings": 274,
+      "seen_at": 1798394411
     },
     "Legendary Reforge Stone ×10": {
-      "sell_listings": 38,
-      "seen_at": 1798392717
+      "sell_listings": 34,
+      "seen_at": 1798394411
     },
     "Legendary Reforge Stone ×5": {
-      "sell_listings": 49,
-      "seen_at": 1798392717
+      "sell_listings": 52,
+      "seen_at": 1798394411
     },
     "Legendary Forge Stone": {
       "sell_listings": 455,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Legendary Forge Stone ×10": {
-      "sell_listings": 130,
-      "seen_at": 1798392717
+      "sell_listings": 121,
+      "seen_at": 1798394411
     },
     "Legendary Forge Stone ×5": {
       "sell_listings": 53,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Vanguard Dash": {
       "sell_listings": 55,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Vanguard Dash · Superior Grade": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Vanguard Dash · Medium Grade": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Jewel of Rejuvenation": {
-      "sell_listings": 380,
-      "seen_at": 1798392717
+      "sell_listings": 383,
+      "seen_at": 1798394411
     },
     "Renewal Core": {
       "sell_listings": 23,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Second Wind": {
       "sell_listings": 189,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "SECOND WIND · Medium Grade": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Winter Heart": {
       "sell_listings": 15,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Winter Star Wand": {
       "sell_listings": 16,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Execution Leap": {
-      "sell_listings": 190,
-      "seen_at": 1798392717
+      "sell_listings": 191,
+      "seen_at": 1798394411
     },
     "EXECUTION LEAP · Medium Grade": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Executioner's Mark · Lv. 1": {
-      "sell_listings": 26,
-      "seen_at": 1798392717
+      "sell_listings": 27,
+      "seen_at": 1798394411
     },
     "SWORDANCER · Superior Grade": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "SWORDANCER · Medium Grade": {
       "sell_listings": 6,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Gladiator Gem · Tier 4": {
       "sell_listings": 9,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Gladiator Gem · Tier 5": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Power Stone": {
-      "sell_listings": 464,
-      "seen_at": 1798392717
+      "sell_listings": 465,
+      "seen_at": 1798394411
     },
     "Relic of Power · Lv. 1": {
       "sell_listings": 23,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent · Astral Archmage +10": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent · Ankharys Eclipse Helm +0": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent · Ankharys Eclipse Greaves +0": {
       "sell_listings": 0,
@@ -11475,155 +11515,155 @@
     },
     "Excellent Legendary · Reaper's Crown +0": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Twin Fang": {
       "sell_listings": 30,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Counterattack": {
       "sell_listings": 254,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "COUNTERATTACK · Medium Grade": {
       "sell_listings": 8,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Harvest Scythe": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Monarch Crown": {
       "sell_listings": 9,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Vampiric Gem · Tier 4": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Blizzard Scepter": {
       "sell_listings": 16,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Cursed Lantern Staff": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Cursed Jewel": {
-      "sell_listings": 42,
-      "seen_at": 1798392717
+      "sell_listings": 45,
+      "seen_at": 1798394411
     },
     "Cursed Jewel ×5": {
       "sell_listings": 0,
       "seen_at": 1798392717
     },
     "Recovery Seal": {
-      "sell_listings": 9,
-      "seen_at": 1798392717
+      "sell_listings": 10,
+      "seen_at": 1798394411
     },
     "Evasive Step": {
       "sell_listings": 100,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "EVASIVE STEP · Superior Grade": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "EVASIVE STEP · Medium Grade": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Infernal Thorn Earring +0": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Infernal Thorn Earring +0": {
       "sell_listings": 12,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Infernal Pumpkin Sword": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Infernal Stone": {
-      "sell_listings": 66,
-      "seen_at": 1798392717
+      "sell_listings": 62,
+      "seen_at": 1798394411
     },
     "Duskwatch Vanguard Boots +0": {
       "sell_listings": 64,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Duskwatch Vanguard Helm +0": {
       "sell_listings": 44,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Duskwatch Vanguard Chestplate +0": {
       "sell_listings": 50,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Duskwatch Vanguard Chestplate +10": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Duskwatch Vanguard Legguards +0": {
       "sell_listings": 35,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Duskreaver +0": {
       "sell_listings": 17,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Nightfang Talons +0": {
       "sell_listings": 59,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Cataclysm Rune · Tier 4": {
       "sell_listings": 11,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "BIGIMPACT · Medium Grade": {
       "sell_listings": 6,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Angelic Stone": {
       "sell_listings": 21,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Celestial Sovereign Bow": {
       "sell_listings": 18,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Celestial Albaro": {
       "sell_listings": 5,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Celestial Orb": {
       "sell_listings": 10,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Celestial Grimoire": {
       "sell_listings": 12,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Ancient Oak · Lv. 1": {
       "sell_listings": 62,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Solar Seraph": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Solar Phoenix Staff": {
       "sell_listings": 15,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Sun Seraph Bow": {
       "sell_listings": 7,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Excellent Sun Seraph Bow": {
       "sell_listings": 10,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Matriarch Silk": {
       "sell_listings": 15,
@@ -11963,7 +12003,7 @@
     },
     "Astralwind Bow I +10": {
       "sell_listings": 2,
-      "seen_at": 1798392717
+      "seen_at": 1798394532
     },
     "Orb of Time +0": {
       "sell_listings": 0,
@@ -12067,7 +12107,7 @@
     },
     "RELENTLESS BARRAGE · Superior Grade": {
       "sell_listings": 4,
-      "seen_at": 1798392717
+      "seen_at": 1798394525
     },
     "RELENTLESS BARRAGE · Medium Grade": {
       "sell_listings": 5,
@@ -12327,7 +12367,7 @@
     },
     "Crimson Manalite": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394488
     },
     "Tide Oracle Helm +0": {
       "sell_listings": 1,
@@ -12783,7 +12823,7 @@
     },
     "Resilience Gem · Tier 4": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394440
     },
     "Resilience Gem · Tier 5": {
       "sell_listings": 1,
@@ -13015,11 +13055,11 @@
     },
     "Defense Gem · Tier 4": {
       "sell_listings": 9,
-      "seen_at": 1798392717
+      "seen_at": 1798394419
     },
     "Limiter Stone": {
       "sell_listings": 118,
-      "seen_at": 1798392717
+      "seen_at": 1798394453
     },
     "Sunturn Ring +0": {
       "sell_listings": 513,
@@ -13191,7 +13231,7 @@
     },
     "Jewel of the Soul ×10": {
       "sell_listings": 16,
-      "seen_at": 1798392717
+      "seen_at": 1798394512
     },
     "Jewel of the Soul ×5": {
       "sell_listings": 3,
@@ -13239,7 +13279,7 @@
     },
     "Excellent Eclipse Dragon Staff +10": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "RICOCHET SHOTS · Superior Grade": {
       "sell_listings": 4,
@@ -13267,7 +13307,7 @@
     },
     "Cursed Jewel ×10": {
       "sell_listings": 3,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Veil Guardian Boots +10": {
       "sell_listings": 0,
@@ -13383,7 +13423,7 @@
     },
     "Excellent Legendary · Eclipse Orb +0": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Mythic · Storm Colossus Greaves +0": {
       "sell_listings": 0,
@@ -13443,7 +13483,7 @@
     },
     "Damage Gem · Tier 5": {
       "sell_listings": 1,
-      "seen_at": 1798392717
+      "seen_at": 1798394411
     },
     "Astral Mirror Ring +10": {
       "sell_listings": 0,
@@ -13532,10 +13572,10 @@
   },
   "login_status": {
     "logged_in": true,
-    "checked_at": 1798392717
+    "checked_at": 1798394412
   },
   "buy_status": {
-    "checked_at": 1798392717,
+    "checked_at": 1798394412,
     "ok": true,
     "updated": 0
   },
