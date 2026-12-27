@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798329197.3909311,
+  "updated_at": 1798332838.1487286,
   "cooldown_until": 1797203490.9953434,
   "prices": {
     "JPY::Excellent Bloodmoon Bow +10": {
@@ -4987,6 +4987,276 @@
       "volume": "",
       "fetched_at": 1798329197.191722,
       "status": "no_listings"
+    },
+    "JPY::Mastery Book · Medium Grade": {
+      "market_hash_name": "Mastery Book · Medium Grade",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 14",
+      "median_price": "¥ 11.60",
+      "volume": "23",
+      "fetched_at": 1798332660.0001833,
+      "status": "ok"
+    },
+    "JPY::Lion's Aegis +0": {
+      "market_hash_name": "Lion's Aegis +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332665.220387,
+      "status": "no_listings"
+    },
+    "JPY::Quiver of the Tides +0": {
+      "market_hash_name": "Quiver of the Tides +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332671.5049124,
+      "status": "no_listings"
+    },
+    "JPY::Aurora Prism Earring +10": {
+      "market_hash_name": "Aurora Prism Earring +10",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332677.2910087,
+      "status": "no_listings"
+    },
+    "JPY::Abyssal Tide Earring +10": {
+      "market_hash_name": "Abyssal Tide Earring +10",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 2,469",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332682.5308378,
+      "status": "ok"
+    },
+    "JPY::Snow Guardian Legguards": {
+      "market_hash_name": "Snow Guardian Legguards",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 165",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332687.8643532,
+      "status": "ok"
+    },
+    "JPY::Abyssal Rune · Tier 4": {
+      "market_hash_name": "Abyssal Rune · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 9",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332693.9407942,
+      "status": "ok"
+    },
+    "JPY::Helper UFO": {
+      "market_hash_name": "Helper UFO",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 18,740",
+      "median_price": "¥ 9,452",
+      "volume": "2",
+      "fetched_at": 1798332700.8158672,
+      "status": "ok"
+    },
+    "JPY::Gladiator Gem · Tier 4": {
+      "market_hash_name": "Gladiator Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 20",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332707.9853857,
+      "status": "ok"
+    },
+    "JPY::Shield Gem · Tier 4": {
+      "market_hash_name": "Shield Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 20",
+      "median_price": "¥ 18.12",
+      "volume": "7",
+      "fetched_at": 1798332714.2512352,
+      "status": "ok"
+    },
+    "JPY::Abyssal Shell Shield +0": {
+      "market_hash_name": "Abyssal Shell Shield +0",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332721.060926,
+      "status": "no_listings"
+    },
+    "JPY::Eclipse Rune · Tier 4": {
+      "market_hash_name": "Eclipse Rune · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 10",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332726.7333393,
+      "status": "ok"
+    },
+    "JPY::Cataclysm Rune · Tier 4": {
+      "market_hash_name": "Cataclysm Rune · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 12",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332733.3643076,
+      "status": "ok"
+    },
+    "JPY::Damage Gem · Tier 4": {
+      "market_hash_name": "Damage Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 119",
+      "median_price": "¥ 118.33",
+      "volume": "15",
+      "fetched_at": 1798332739.3473797,
+      "status": "ok"
+    },
+    "JPY::Divine Protection Stone": {
+      "market_hash_name": "Divine Protection Stone",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 1,520",
+      "median_price": "¥ 1,159.35",
+      "volume": "31",
+      "fetched_at": 1798332746.4364007,
+      "status": "ok"
+    },
+    "JPY::Vampiric Gem · Tier 4": {
+      "market_hash_name": "Vampiric Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 30",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332752.7938712,
+      "status": "ok"
+    },
+    "JPY::Legendary · Ankharys Eclipse Helm +0": {
+      "market_hash_name": "Legendary · Ankharys Eclipse Helm +0",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 73",
+      "median_price": "¥ 41",
+      "volume": "2",
+      "fetched_at": 1798332759.818111,
+      "status": "ok"
+    },
+    "JPY::Legendary · Ankharys Eclipse Greaves +0": {
+      "market_hash_name": "Legendary · Ankharys Eclipse Greaves +0",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 220",
+      "median_price": "¥ 79",
+      "volume": "1",
+      "fetched_at": 1798332765.0030704,
+      "status": "ok"
+    },
+    "JPY::Berserker Gem · Tier 4": {
+      "market_hash_name": "Berserker Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 85",
+      "median_price": "¥ 85.97",
+      "volume": "3",
+      "fetched_at": 1798332770.750904,
+      "status": "ok"
+    },
+    "JPY::Titan Gem · Tier 4": {
+      "market_hash_name": "Titan Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 340",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332776.3006718,
+      "status": "ok"
+    },
+    "JPY::Bastion Gem · Tier 4": {
+      "market_hash_name": "Bastion Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 37",
+      "median_price": "¥ 7.73",
+      "volume": "1",
+      "fetched_at": 1798332782.9379303,
+      "status": "ok"
+    },
+    "JPY::Damage Gem · Tier 5": {
+      "market_hash_name": "Damage Gem · Tier 5",
+      "currency_code": "JPY",
+      "lowest_price": "",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332788.84132,
+      "status": "no_listings"
+    },
+    "JPY::Hunter Gem · Tier 4": {
+      "market_hash_name": "Hunter Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 170",
+      "median_price": "¥ 120.74",
+      "volume": "5",
+      "fetched_at": 1798332795.2601144,
+      "status": "ok"
+    },
+    "JPY::Skill Gem · Tier 4": {
+      "market_hash_name": "Skill Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 90",
+      "median_price": "¥ 73.01",
+      "volume": "30",
+      "fetched_at": 1798332801.2952724,
+      "status": "ok"
+    },
+    "JPY::Wisdom Gem · Tier 4": {
+      "market_hash_name": "Wisdom Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 23",
+      "median_price": "¥ 18.60",
+      "volume": "5",
+      "fetched_at": 1798332808.161245,
+      "status": "ok"
+    },
+    "JPY::Sentinel Gem · Tier 5": {
+      "market_hash_name": "Sentinel Gem · Tier 5",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 200",
+      "median_price": "",
+      "volume": "",
+      "fetched_at": 1798332813.547667,
+      "status": "ok"
+    },
+    "JPY::Critical Damage Gem · Tier 4": {
+      "market_hash_name": "Critical Damage Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 43",
+      "median_price": "¥ 24.15",
+      "volume": "2",
+      "fetched_at": 1798332819.9995046,
+      "status": "ok"
+    },
+    "JPY::Experience Gem · Tier 4": {
+      "market_hash_name": "Experience Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 150",
+      "median_price": "¥ 165.41",
+      "volume": "11",
+      "fetched_at": 1798332826.0643466,
+      "status": "ok"
+    },
+    "JPY::Life Gem · Tier 4": {
+      "market_hash_name": "Life Gem · Tier 4",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 22",
+      "median_price": "¥ 21.50",
+      "volume": "2",
+      "fetched_at": 1798332831.6095924,
+      "status": "ok"
+    },
+    "JPY::Pearl Leviathan": {
+      "market_hash_name": "Pearl Leviathan",
+      "currency_code": "JPY",
+      "lowest_price": "¥ 148",
+      "median_price": "¥ 146.10",
+      "volume": "2",
+      "fetched_at": 1798332837.9727137,
+      "status": "ok"
     }
   },
   "attempts": {},
